@@ -14259,6 +14259,21 @@ body.page-inclusive-design-lab .work-detail [data-work-detail-title] {
   text-transform: none;
 }
 
+/* Long academic title — open leading so lines don’t collide */
+body.page-inclusive-lab .work-detail__title,
+body.page-inclusive-design-lab .work-detail__title {
+  letter-spacing: -0.02em;
+  line-height: 1.14;
+}
+
+body.page-inclusive-lab .work-detail__title-line,
+body.page-inclusive-design-lab .work-detail__title-line,
+body.page-inclusive-lab .work-detail [data-work-detail-title],
+body.page-inclusive-design-lab .work-detail [data-work-detail-title] {
+  font-size: clamp(1.85rem, 5.2vw, 3.35rem);
+  line-height: inherit;
+}
+
 body.page-nordstrom-rack-pickup .work-detail__section--fav-moment .work-detail__heading,
 body.page-inclusive-lab .work-detail__section--fav-moment .work-detail__heading,
 body.page-inclusive-design-lab .work-detail__section--fav-moment .work-detail__heading {
