@@ -15315,16 +15315,18 @@ body.page-web-design .web-design-grid {
   gap: clamp(1.75rem, 4vw, 2.75rem) clamp(1rem, 2.5vw, 1.75rem);
 }
 
-@media (min-width: 700px) {
+@media (min-width: 700px) and (max-width: 1099.98px) {
   body.page-web-design .web-design-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  body.page-web-design .web-design-piece:nth-child(3n + 1) {
+  body.page-web-design .web-design-piece:nth-child(1),
+  body.page-web-design .web-design-piece:nth-child(4) {
     grid-column: span 2;
   }
 
-  body.page-web-design .web-design-piece:nth-child(3n + 1) .web-design-piece__media {
+  body.page-web-design .web-design-piece:nth-child(1) .web-design-piece__media,
+  body.page-web-design .web-design-piece:nth-child(4) .web-design-piece__media {
     aspect-ratio: 21 / 10;
   }
 }
@@ -15334,16 +15336,29 @@ body.page-web-design .web-design-grid {
     grid-template-columns: repeat(6, 1fr);
   }
 
-  body.page-web-design .web-design-piece:nth-child(3n + 1) {
+  body.page-web-design .web-design-piece:nth-child(1) {
     grid-column: span 4;
   }
 
-  body.page-web-design .web-design-piece:nth-child(3n + 2),
-  body.page-web-design .web-design-piece:nth-child(3n + 3) {
+  body.page-web-design .web-design-piece:nth-child(2) {
     grid-column: span 2;
   }
 
-  body.page-web-design .web-design-piece:nth-child(3n + 1) .web-design-piece__media {
+  body.page-web-design .web-design-piece:nth-child(3) {
+    grid-column: span 2;
+  }
+
+  body.page-web-design .web-design-piece:nth-child(4) {
+    grid-column: span 4;
+  }
+
+  body.page-web-design .web-design-piece:nth-child(5),
+  body.page-web-design .web-design-piece:nth-child(6) {
+    grid-column: span 3;
+  }
+
+  body.page-web-design .web-design-piece:nth-child(1) .web-design-piece__media,
+  body.page-web-design .web-design-piece:nth-child(4) .web-design-piece__media {
     aspect-ratio: 16 / 9;
   }
 }
