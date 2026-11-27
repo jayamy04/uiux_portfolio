@@ -14550,7 +14550,9 @@ body.page-nordstrom-rack-pickup .work-detail__usability-finding > .work-detail__
   margin: 0;
 }
 
-body.page-nordstrom-rack-pickup .work-detail__quote-caption {
+body.page-nordstrom-rack-pickup .work-detail__quote-caption,
+body.page-inclusive-lab .work-detail__quote-caption,
+body.page-inclusive-design-lab .work-detail__quote-caption {
   margin: clamp(10px, 1.5vh, 14px) 0 0;
   padding-left: clamp(20px, 3vw, 28px);
   font-size: clamp(0.8125rem, 0.9vw, 0.875rem);
@@ -14558,6 +14560,18 @@ body.page-nordstrom-rack-pickup .work-detail__quote-caption {
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: rgba(255, 255, 255, 0.52);
+}
+
+body.page-inclusive-lab .work-detail__quote,
+body.page-inclusive-design-lab .work-detail__quote {
+  margin: clamp(20px, 3vh, 28px) 0;
+}
+
+body.page-inclusive-lab .work-detail__quote blockquote,
+body.page-inclusive-design-lab .work-detail__quote blockquote {
+  margin: 0;
+  padding-left: clamp(20px, 3vw, 28px);
+  border-left: 2px solid rgba(197, 220, 173, 0.45);
 }
 
 body.page-nordstrom-rack-pickup .work-detail__usability-finding .work-detail__note {
