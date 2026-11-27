@@ -14259,11 +14259,15 @@ body.page-inclusive-design-lab .work-detail [data-work-detail-title] {
   text-transform: none;
 }
 
-body.page-nordstrom-rack-pickup .work-detail__section--fav-moment .work-detail__heading {
+body.page-nordstrom-rack-pickup .work-detail__section--fav-moment .work-detail__heading,
+body.page-inclusive-lab .work-detail__section--fav-moment .work-detail__heading,
+body.page-inclusive-design-lab .work-detail__section--fav-moment .work-detail__heading {
   margin-bottom: clamp(18px, 2.8vh, 28px);
 }
 
-body.page-nordstrom-rack-pickup .work-detail__fav-split {
+body.page-nordstrom-rack-pickup .work-detail__fav-split,
+body.page-inclusive-lab .work-detail__fav-split,
+body.page-inclusive-design-lab .work-detail__fav-split {
   display: grid;
   grid-template-columns: minmax(200px, 280px) minmax(0, 1fr);
   gap: clamp(28px, 4vw, 56px);
@@ -14276,7 +14280,9 @@ body.page-nordstrom-rack-pickup .work-detail__fav-split {
   box-shadow: none;
 }
 
-body.page-nordstrom-rack-pickup .work-detail__figure--fav-clip {
+body.page-nordstrom-rack-pickup .work-detail__figure--fav-clip,
+body.page-inclusive-lab .work-detail__figure--fav-clip,
+body.page-inclusive-design-lab .work-detail__figure--fav-clip {
   width: 100%;
   max-width: 280px;
   margin: 0;
@@ -14284,7 +14290,11 @@ body.page-nordstrom-rack-pickup .work-detail__figure--fav-clip {
 }
 
 body.page-nordstrom-rack-pickup .work-detail__figure--fav-clip .work-detail__figure-frame--video,
-body.page-nordstrom-rack-pickup .work-detail__figure--fav-clip .work-detail__figure-frame--editorial {
+body.page-nordstrom-rack-pickup .work-detail__figure--fav-clip .work-detail__figure-frame--editorial,
+body.page-inclusive-lab .work-detail__figure--fav-clip .work-detail__figure-frame--poster,
+body.page-inclusive-design-lab .work-detail__figure--fav-clip .work-detail__figure-frame--poster,
+body.page-inclusive-lab .work-detail__figure--fav-clip .work-detail__figure-frame--editorial,
+body.page-inclusive-design-lab .work-detail__figure--fav-clip .work-detail__figure-frame--editorial {
   display: block;
   width: 100%;
   max-height: none;
@@ -14299,7 +14309,9 @@ body.page-nordstrom-rack-pickup .work-detail__figure--fav-clip .work-detail__fig
     0 16px 40px rgba(0, 0, 0, 0.42);
 }
 
-body.page-nordstrom-rack-pickup .work-detail__figure--fav-clip video {
+body.page-nordstrom-rack-pickup .work-detail__figure--fav-clip video,
+body.page-inclusive-lab .work-detail__figure--fav-clip img,
+body.page-inclusive-design-lab .work-detail__figure--fav-clip img {
   display: block;
   width: 100%;
   height: auto;
@@ -14310,7 +14322,9 @@ body.page-nordstrom-rack-pickup .work-detail__figure--fav-clip video {
   background: #0a0f0c;
 }
 
-body.page-nordstrom-rack-pickup .work-detail__figure--fav-clip .work-detail__figure-caption {
+body.page-nordstrom-rack-pickup .work-detail__figure--fav-clip .work-detail__figure-caption,
+body.page-inclusive-lab .work-detail__figure--fav-clip .work-detail__figure-caption,
+body.page-inclusive-design-lab .work-detail__figure--fav-clip .work-detail__figure-caption {
   margin-top: 12px;
   text-align: center;
   max-width: none;
@@ -14319,27 +14333,37 @@ body.page-nordstrom-rack-pickup .work-detail__figure--fav-clip .work-detail__fig
   color: rgba(255, 255, 255, 0.55);
 }
 
-body.page-nordstrom-rack-pickup .work-detail__prose--fav {
+body.page-nordstrom-rack-pickup .work-detail__prose--fav,
+body.page-inclusive-lab .work-detail__prose--fav,
+body.page-inclusive-design-lab .work-detail__prose--fav {
   margin-top: 0;
   gap: clamp(14px, 2vh, 20px);
 }
 
-body.page-nordstrom-rack-pickup .work-detail__prose--fav p {
+body.page-nordstrom-rack-pickup .work-detail__prose--fav p,
+body.page-inclusive-lab .work-detail__prose--fav p,
+body.page-inclusive-design-lab .work-detail__prose--fav p {
   margin: 0;
 }
 
 @media (max-width: 820px) {
-  body.page-nordstrom-rack-pickup .work-detail__fav-split {
+  body.page-nordstrom-rack-pickup .work-detail__fav-split,
+  body.page-inclusive-lab .work-detail__fav-split,
+  body.page-inclusive-design-lab .work-detail__fav-split {
     grid-template-columns: 1fr;
     gap: clamp(20px, 3vh, 28px);
     justify-items: center;
   }
 
-  body.page-nordstrom-rack-pickup .work-detail__figure--fav-clip {
+  body.page-nordstrom-rack-pickup .work-detail__figure--fav-clip,
+  body.page-inclusive-lab .work-detail__figure--fav-clip,
+  body.page-inclusive-design-lab .work-detail__figure--fav-clip {
     max-width: min(260px, 72vw);
   }
 
-  body.page-nordstrom-rack-pickup .work-detail__prose--fav {
+  body.page-nordstrom-rack-pickup .work-detail__prose--fav,
+  body.page-inclusive-lab .work-detail__prose--fav,
+  body.page-inclusive-design-lab .work-detail__prose--fav {
     justify-self: stretch;
   }
 }
@@ -14464,26 +14488,34 @@ body.page-nordstrom-rack-pickup .work-detail__table-wrap {
   box-shadow: none;
 }
 
-body.page-nordstrom-rack-pickup .work-detail__usability-findings {
+body.page-nordstrom-rack-pickup .work-detail__usability-findings,
+body.page-inclusive-lab .work-detail__usability-findings,
+body.page-inclusive-design-lab .work-detail__usability-findings {
   display: flex;
   flex-direction: column;
   gap: clamp(40px, 6vh, 56px);
   margin-top: clamp(16px, 2.5vh, 24px);
 }
 
-body.page-nordstrom-rack-pickup .work-detail__usability-findings-group {
+body.page-nordstrom-rack-pickup .work-detail__usability-findings-group,
+body.page-inclusive-lab .work-detail__usability-findings-group,
+body.page-inclusive-design-lab .work-detail__usability-findings-group {
   display: flex;
   flex-direction: column;
   gap: clamp(24px, 3.5vh, 36px);
 }
 
-body.page-nordstrom-rack-pickup .work-detail__usability-findings-group > .work-detail__kicker {
+body.page-nordstrom-rack-pickup .work-detail__usability-findings-group > .work-detail__kicker,
+body.page-inclusive-lab .work-detail__usability-findings-group > .work-detail__kicker,
+body.page-inclusive-design-lab .work-detail__usability-findings-group > .work-detail__kicker {
   margin-bottom: clamp(4px, 0.8vh, 8px);
   padding-bottom: 0;
   border-bottom: none;
 }
 
-body.page-nordstrom-rack-pickup .work-detail__usability-finding {
+body.page-nordstrom-rack-pickup .work-detail__usability-finding,
+body.page-inclusive-lab .work-detail__usability-finding,
+body.page-inclusive-design-lab .work-detail__usability-finding {
   display: flex;
   flex-direction: column;
   gap: clamp(16px, 2.5vh, 24px);
@@ -14491,7 +14523,9 @@ body.page-nordstrom-rack-pickup .work-detail__usability-finding {
   border: none;
 }
 
-body.page-nordstrom-rack-pickup .work-detail__usability-finding:last-child {
+body.page-nordstrom-rack-pickup .work-detail__usability-finding:last-child,
+body.page-inclusive-lab .work-detail__usability-finding:last-child,
+body.page-inclusive-design-lab .work-detail__usability-finding:last-child {
   padding-bottom: 0;
 }
 
@@ -14534,19 +14568,27 @@ body.page-nordstrom-rack-pickup .work-detail__usability-finding--results {
   background: none;
 }
 
-body.page-nordstrom-rack-pickup .work-detail__usability-finding .work-detail__prose {
+body.page-nordstrom-rack-pickup .work-detail__usability-finding .work-detail__prose,
+body.page-inclusive-lab .work-detail__usability-finding .work-detail__prose,
+body.page-inclusive-design-lab .work-detail__usability-finding .work-detail__prose {
   margin-top: 0;
   gap: clamp(14px, 2vh, 20px);
 }
 
-body.page-nordstrom-rack-pickup .work-detail__usability-quotes {
+body.page-nordstrom-rack-pickup .work-detail__usability-quotes,
+body.page-inclusive-lab .work-detail__usability-quotes,
+body.page-inclusive-design-lab .work-detail__usability-quotes {
   display: flex;
   flex-direction: column;
   gap: clamp(14px, 2vh, 20px);
 }
 
 body.page-nordstrom-rack-pickup .work-detail__usability-finding .work-detail__quote,
-body.page-nordstrom-rack-pickup .work-detail__usability-finding > .work-detail__quote {
+body.page-nordstrom-rack-pickup .work-detail__usability-finding > .work-detail__quote,
+body.page-inclusive-lab .work-detail__usability-finding .work-detail__quote,
+body.page-inclusive-lab .work-detail__usability-finding > .work-detail__quote,
+body.page-inclusive-design-lab .work-detail__usability-finding .work-detail__quote,
+body.page-inclusive-design-lab .work-detail__usability-finding > .work-detail__quote {
   margin: 0;
 }
 
