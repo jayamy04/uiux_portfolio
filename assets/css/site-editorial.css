@@ -15828,3 +15828,39 @@ body.page-inclusive-design-lab .work-detail__prose--impact-paper {
   }
 }
 
+
+/* Case study body text — brighter for readability */
+body.page-nordstrom-rack .work-detail__prose p,
+body.page-nordstrom-rack-pickup .work-detail__prose p,
+body.page-inclusive-lab .work-detail__prose p,
+body.page-inclusive-design-lab .work-detail__prose p,
+body.page-sound-transit .work-detail__prose p,
+body.page-ai-healthcare .work-detail__prose p,
+body.page-board-games-onboarding .work-detail__prose p,
+body.page-course-registration .work-detail__prose p,
+body.page-fashionxai-research .work-detail__prose p,
+body.page-assisted-driving-vision .work-detail__prose p,
+body.page-nordstrom-rack .work-detail__prose li,
+body.page-nordstrom-rack-pickup .work-detail__prose li,
+body.page-inclusive-lab .work-detail__prose li,
+body.page-inclusive-design-lab .work-detail__prose li,
+body.page-sound-transit .work-detail__prose li,
+body.page-ai-healthcare .work-detail__prose li,
+body.page-board-games-onboarding .work-detail__prose li,
+body.page-course-registration .work-detail__prose li,
+body.page-fashionxai-research .work-detail__prose li,
+body.page-assisted-driving-vision .work-detail__prose li,
+body.page-nordstrom-rack .work-detail__meta dd,
+body.page-nordstrom-rack-pickup .work-detail__meta dd,
+body.page-inclusive-lab .work-detail__meta dd,
+body.page-inclusive-design-lab .work-detail__meta dd {
+  color: rgba(255, 255, 255, 0.96);
+}
+
+body.page-nordstrom-rack .work-detail__quote p,
+body.page-nordstrom-rack-pickup .work-detail__quote p,
+body.page-inclusive-lab .work-detail__quote p,
+body.page-inclusive-design-lab .work-detail__quote p {
+  color: rgba(255, 255, 255, 0.98);
+}
+
