@@ -11876,43 +11876,59 @@ body.page-inclusive-design-lab .work-detail__section--poster .work-detail__figur
   height: auto;
 }
 
-/* Poster Presentation — proportional media, mural-matched scale */
-body.page-inclusive-lab .work-detail__section--poster .work-detail__figure,
-body.page-inclusive-design-lab .work-detail__section--poster .work-detail__figure {
-  width: min(100%, 26rem);
-  max-width: min(100%, 26rem);
-  margin: clamp(20px, 3vh, 28px) 0 0;
+/* Impact — poster follow-on (continuing prose + proportional media) */
+body.page-inclusive-lab .work-detail__impact-poster,
+body.page-inclusive-design-lab .work-detail__impact-poster {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: clamp(20px, 3vh, 28px);
+  margin-top: clamp(28px, 4vh, 40px);
 }
 
-body.page-inclusive-lab .work-detail__section--poster .work-detail__figure-frame--poster,
-body.page-inclusive-design-lab .work-detail__section--poster .work-detail__figure-frame--poster {
+body.page-inclusive-lab .work-detail__impact-poster .work-detail__prose,
+body.page-inclusive-design-lab .work-detail__impact-poster .work-detail__prose {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+}
+
+body.page-inclusive-lab .work-detail__impact-poster .work-detail__figure,
+body.page-inclusive-design-lab .work-detail__impact-poster .work-detail__figure {
+  width: min(100%, 26rem);
+  max-width: min(100%, 26rem);
+  margin: 0;
+}
+
+body.page-inclusive-lab .work-detail__impact-poster .work-detail__figure-frame--poster,
+body.page-inclusive-design-lab .work-detail__impact-poster .work-detail__figure-frame--poster {
   border-radius: 6px;
   border: 1px solid rgba(232, 236, 220, 0.14);
   background: #0a0f0c;
   box-shadow: 0 14px 32px rgba(0, 0, 0, 0.2);
 }
 
-body.page-inclusive-lab .work-detail__section--poster .work-detail__split,
-body.page-inclusive-design-lab .work-detail__section--poster .work-detail__split {
+body.page-inclusive-lab .work-detail__impact-poster .work-detail__split,
+body.page-inclusive-design-lab .work-detail__impact-poster .work-detail__split {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(14px, 2vw, 20px);
   width: min(100%, 42rem);
   max-width: min(100%, 42rem);
-  margin-top: clamp(20px, 3vh, 28px);
+  margin: 0;
   align-items: start;
 }
 
-body.page-inclusive-lab .work-detail__section--poster .work-detail__split .work-detail__figure,
-body.page-inclusive-design-lab .work-detail__section--poster .work-detail__split .work-detail__figure {
+body.page-inclusive-lab .work-detail__impact-poster .work-detail__split .work-detail__figure,
+body.page-inclusive-design-lab .work-detail__impact-poster .work-detail__split .work-detail__figure {
   width: 100%;
   max-width: none;
   margin: 0;
 }
 
 @media only screen and (max-width: 767px) {
-  body.page-inclusive-lab .work-detail__section--poster .work-detail__split,
-  body.page-inclusive-design-lab .work-detail__section--poster .work-detail__split {
+  body.page-inclusive-lab .work-detail__impact-poster .work-detail__split,
+  body.page-inclusive-design-lab .work-detail__impact-poster .work-detail__split {
     grid-template-columns: minmax(0, 1fr);
     width: min(100%, 26rem);
     max-width: min(100%, 26rem);
