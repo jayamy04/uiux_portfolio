@@ -15913,6 +15913,33 @@ body.page-inclusive-design-lab .work-detail__usability-finding--tactile {
 }
 
 
+/* Thank You — closing portrait, mural-matched portrait scale */
+body.page-inclusive-lab .work-detail__section--thanks .work-detail__figure--thanks,
+body.page-inclusive-design-lab .work-detail__section--thanks .work-detail__figure--thanks {
+  width: min(100%, 26rem);
+  max-width: min(100%, 26rem);
+  margin: clamp(24px, 3.5vh, 36px) 0 0;
+}
+
+body.page-inclusive-lab .work-detail__figure-frame--thanks,
+body.page-inclusive-design-lab .work-detail__figure-frame--thanks {
+  max-height: none;
+  overflow: hidden;
+  border-radius: 6px;
+  border: 1px solid rgba(232, 236, 220, 0.14);
+  background: #0a0f0c;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.2);
+}
+
+body.page-inclusive-lab .work-detail__figure-frame--thanks img,
+body.page-inclusive-design-lab .work-detail__figure-frame--thanks img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  object-position: center center;
+}
+
 /* Inclusive Design — Impact paper: story, then figure */
 body.page-inclusive-lab .work-detail__impact-paper,
 body.page-inclusive-design-lab .work-detail__impact-paper {
