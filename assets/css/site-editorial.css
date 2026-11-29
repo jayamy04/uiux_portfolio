@@ -10781,9 +10781,11 @@ body.page-makeability-lab .work-detail__subtitle,
 body.page-nordstrom-rack .work-detail__subtitle, body.page-ai-healthcare .work-detail__subtitle,
 body.page-board-games-onboarding .work-detail__subtitle, body.page-course-registration .work-detail__subtitle, body.page-fashionxai-research .work-detail__subtitle, body.page-assisted-driving-vision .work-detail__subtitle,
 body.page-sound-transit .work-detail__subtitle,
-body.page-inclusive-lab .work-detail__subtitle {
+body.page-inclusive-lab .work-detail__subtitle,
+body.page-inclusive-design-lab .work-detail__subtitle {
   margin: clamp(16px, 2.5vh, 24px) 0 0;
-  max-width: 36em;
+  width: 100%;
+  max-width: none;
   font-family: var(--tj-ff-body);
   font-size: clamp(1.0625rem, 1.2vw, 1.1875rem);
   font-weight: var(--tj-fw-medium);
