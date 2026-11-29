@@ -15549,15 +15549,18 @@ body.page-course-registration .work-detail,
 body.page-fashionxai-research .work-detail,
 body.page-assisted-driving-vision .work-detail {
   box-sizing: border-box;
-  width: min(calc(100vw - 28px), 96rem);
-  max-width: min(calc(100vw - 28px), 96rem);
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  width: min(calc(100vw - 28px), 90rem);
+  max-width: min(calc(100vw - 28px), 90rem);
   margin-top: clamp(40px, 7vh, 72px);
   margin-left: auto;
   margin-right: auto;
   padding:
-    clamp(2.25rem, 5vw, 3.75rem)
-    clamp(2rem, 4.5vw, 4rem)
-    clamp(3rem, 7vh, 5rem);
+    clamp(2.35rem, 5.2vw, 3.85rem)
+    clamp(2.15rem, 4.8vw, 4.25rem)
+    clamp(3.1rem, 7.2vh, 5.1rem);
   border-radius: clamp(18px, 2vw, 28px);
   border: 1px solid rgba(232, 236, 220, 0.28);
   background:
@@ -15570,6 +15573,7 @@ body.page-assisted-driving-vision .work-detail {
     0 0 0 1px rgba(0, 0, 0, 0.25),
     0 18px 40px rgba(0, 0, 0, 0.28),
     0 48px 96px rgba(0, 0, 0, 0.22);
+  overflow: hidden;
 }
 
 body.page-nordstrom-rack .work-detail__hero-inner,
@@ -15592,8 +15596,11 @@ body.page-board-games-onboarding .work-detail__inner,
 body.page-course-registration .work-detail__inner,
 body.page-fashionxai-research .work-detail__inner,
 body.page-assisted-driving-vision .work-detail__inner {
+  box-sizing: border-box;
   max-width: none;
   width: 100%;
+  margin-left: 0;
+  margin-right: 0;
 }
 
 body.page-nordstrom-rack .work-detail__hero,
@@ -15607,6 +15614,59 @@ body.page-course-registration .work-detail__hero,
 body.page-fashionxai-research .work-detail__hero,
 body.page-assisted-driving-vision .work-detail__hero {
   padding-top: 0;
+  padding-bottom: clamp(20px, 3vh, 32px);
+}
+
+/* Content rhythm inside the card — one continuous body, not sparse slabs */
+body.page-nordstrom-rack .work-detail__section,
+body.page-nordstrom-rack-pickup .work-detail__section,
+body.page-inclusive-lab .work-detail__section,
+body.page-inclusive-design-lab .work-detail__section,
+body.page-sound-transit .work-detail__section,
+body.page-ai-healthcare .work-detail__section,
+body.page-board-games-onboarding .work-detail__section,
+body.page-course-registration .work-detail__section,
+body.page-fashionxai-research .work-detail__section,
+body.page-assisted-driving-vision .work-detail__section {
+  padding-top: clamp(32px, 4.5vh, 48px);
+  padding-bottom: 0;
+  width: 100%;
+}
+
+body.page-nordstrom-rack .work-detail__section:last-child,
+body.page-nordstrom-rack-pickup .work-detail__section:last-child,
+body.page-inclusive-lab .work-detail__section:last-child,
+body.page-inclusive-design-lab .work-detail__section:last-child,
+body.page-sound-transit .work-detail__section:last-child,
+body.page-ai-healthcare .work-detail__section:last-child,
+body.page-board-games-onboarding .work-detail__section:last-child,
+body.page-course-registration .work-detail__section:last-child,
+body.page-fashionxai-research .work-detail__section:last-child,
+body.page-assisted-driving-vision .work-detail__section:last-child {
+  padding-bottom: 0;
+}
+
+body.page-nordstrom-rack .work-detail__prose,
+body.page-nordstrom-rack-pickup .work-detail__prose,
+body.page-inclusive-lab .work-detail__prose,
+body.page-inclusive-design-lab .work-detail__prose,
+body.page-sound-transit .work-detail__prose,
+body.page-ai-healthcare .work-detail__prose,
+body.page-board-games-onboarding .work-detail__prose,
+body.page-course-registration .work-detail__prose,
+body.page-fashionxai-research .work-detail__prose,
+body.page-assisted-driving-vision .work-detail__prose,
+body.page-nordstrom-rack .work-detail__usability-findings,
+body.page-nordstrom-rack-pickup .work-detail__usability-findings,
+body.page-inclusive-lab .work-detail__usability-findings,
+body.page-inclusive-design-lab .work-detail__usability-findings,
+body.page-nordstrom-rack .work-detail__quote,
+body.page-nordstrom-rack-pickup .work-detail__quote,
+body.page-inclusive-lab .work-detail__quote,
+body.page-inclusive-design-lab .work-detail__quote {
+  width: 100%;
+  max-width: none;
+  box-sizing: border-box;
 }
 
 /* Drop the card further below the sticky nav */
