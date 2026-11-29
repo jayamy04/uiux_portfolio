@@ -14773,12 +14773,21 @@ body.page-inclusive-design-lab .work-detail__quote blockquote {
   --quote-bubble: color-mix(in srgb, var(--site-accent) 14%, #161a16);
   position: relative;
   margin: 0;
-  padding: clamp(18px, 2.4vw, 24px) clamp(20px, 2.8vw, 28px);
+  /* Slightly less bottom padding — italic line-height reads bottom-heavy otherwise */
+  padding: clamp(16px, 2vw, 20px) clamp(22px, 2.8vw, 28px) clamp(12px, 1.6vw, 16px);
   border: none;
-  border-radius: 1.25rem 1.25rem 1.25rem 0.35rem;
+  border-radius: 1.75rem;
   background: var(--quote-bubble);
   box-shadow: none;
   filter: drop-shadow(0 10px 22px rgba(0, 0, 0, 0.22));
+}
+
+body.page-nordstrom-rack .work-detail__quote blockquote p,
+body.page-nordstrom-rack-pickup .work-detail__quote blockquote p,
+body.page-inclusive-lab .work-detail__quote blockquote p,
+body.page-inclusive-design-lab .work-detail__quote blockquote p {
+  margin: 0;
+  line-height: 1.55;
 }
 
 body.page-nordstrom-rack .work-detail__quote blockquote::after,
