@@ -14663,7 +14663,7 @@ body.page-nordstrom-rack-pickup .work-detail__quote-caption,
 body.page-inclusive-lab .work-detail__quote-caption,
 body.page-inclusive-design-lab .work-detail__quote-caption {
   margin: clamp(10px, 1.5vh, 14px) 0 0;
-  padding-left: clamp(20px, 3vw, 28px);
+  padding-left: 0;
   font-size: clamp(0.8125rem, 0.9vw, 0.875rem);
   font-weight: var(--tj-fw-medium);
   letter-spacing: 0.06em;
