@@ -14705,10 +14705,23 @@ body.page-inclusive-design-lab .work-detail__quote {
 }
 
 body.page-inclusive-lab .work-detail__quote blockquote,
-body.page-inclusive-design-lab .work-detail__quote blockquote {
+body.page-inclusive-design-lab .work-detail__quote blockquote,
+body.page-nordstrom-rack .work-detail__quote blockquote,
+body.page-nordstrom-rack-pickup .work-detail__quote blockquote,
+body.page-sound-transit .work-detail__quote blockquote,
+body.page-ai-healthcare .work-detail__quote blockquote,
+body.page-board-games-onboarding .work-detail__quote blockquote,
+body.page-course-registration .work-detail__quote blockquote,
+body.page-fashionxai-research .work-detail__quote blockquote,
+body.page-assisted-driving-vision .work-detail__quote blockquote {
   margin: 0;
-  padding-left: clamp(20px, 3vw, 28px);
-  border-left: 2px solid rgba(197, 220, 173, 0.45);
+  padding-left: 0;
+  border-left: none;
+}
+
+/* Keep a single outer accent bar on the quote figure only */
+.work-detail__quote blockquote {
+  border-left: none;
 }
 
 body.page-nordstrom-rack-pickup .work-detail__usability-finding .work-detail__note {
