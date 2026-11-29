@@ -14691,8 +14691,8 @@ body.page-inclusive-design-lab .work-detail__usability-finding > .work-detail__q
 body.page-nordstrom-rack-pickup .work-detail__quote-caption,
 body.page-inclusive-lab .work-detail__quote-caption,
 body.page-inclusive-design-lab .work-detail__quote-caption {
-  margin: clamp(10px, 1.5vh, 14px) 0 0;
-  padding-left: 0;
+  margin: clamp(12px, 1.6vh, 16px) 0 0;
+  padding-left: clamp(6px, 0.8vw, 10px);
   font-size: clamp(0.8125rem, 0.9vw, 0.875rem);
   font-weight: var(--tj-fw-medium);
   letter-spacing: 0.06em;
@@ -14723,6 +14723,46 @@ body.page-assisted-driving-vision .work-detail__quote blockquote {
 /* Keep a single outer accent bar on the quote figure only */
 .work-detail__quote blockquote {
   border-left: none;
+}
+
+/* Talk-bubble quotes — IDL + Nordstrom findings */
+body.page-nordstrom-rack .work-detail__quote,
+body.page-nordstrom-rack-pickup .work-detail__quote,
+body.page-inclusive-lab .work-detail__quote,
+body.page-inclusive-design-lab .work-detail__quote {
+  border-left: none;
+  background: transparent;
+  padding: 0;
+  max-width: 40rem;
+}
+
+body.page-nordstrom-rack .work-detail__quote blockquote,
+body.page-nordstrom-rack-pickup .work-detail__quote blockquote,
+body.page-inclusive-lab .work-detail__quote blockquote,
+body.page-inclusive-design-lab .work-detail__quote blockquote {
+  --quote-bubble: rgba(197, 220, 173, 0.12);
+  position: relative;
+  margin: 0;
+  padding: clamp(18px, 2.4vw, 24px) clamp(20px, 2.8vw, 28px);
+  border: none;
+  border-radius: 1.35rem 1.35rem 1.35rem 0.35rem;
+  background: var(--quote-bubble);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.16);
+}
+
+body.page-nordstrom-rack .work-detail__quote blockquote::after,
+body.page-nordstrom-rack-pickup .work-detail__quote blockquote::after,
+body.page-inclusive-lab .work-detail__quote blockquote::after,
+body.page-inclusive-design-lab .work-detail__quote blockquote::after {
+  content: "";
+  position: absolute;
+  left: 18px;
+  bottom: -9px;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 10px 12px 0 0;
+  border-color: var(--quote-bubble) transparent transparent transparent;
 }
 
 body.page-nordstrom-rack-pickup .work-detail__usability-finding .work-detail__note {
