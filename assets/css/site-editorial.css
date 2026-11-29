@@ -15806,9 +15806,11 @@ body.page-inclusive-design-lab .work-detail__prose--method-focus {
 }
 
 
-/* Inclusive Design — AI accuracy evidence visual (full image, mural-matched size) */
+/* Inclusive Design — finding evidence visuals (full image, mural-matched size) */
 body.page-inclusive-lab .work-detail__accuracy-visual,
-body.page-inclusive-design-lab .work-detail__accuracy-visual {
+body.page-inclusive-design-lab .work-detail__accuracy-visual,
+body.page-inclusive-lab .work-detail__finding-visual,
+body.page-inclusive-design-lab .work-detail__finding-visual {
   width: min(100%, 42rem);
   max-width: min(100%, 42rem);
   margin: clamp(4px, 1vh, 10px) 0 0;
@@ -15820,7 +15822,9 @@ body.page-inclusive-design-lab .work-detail__accuracy-visual {
 }
 
 body.page-inclusive-lab .work-detail__accuracy-visual img,
-body.page-inclusive-design-lab .work-detail__accuracy-visual img {
+body.page-inclusive-design-lab .work-detail__accuracy-visual img,
+body.page-inclusive-lab .work-detail__finding-visual img,
+body.page-inclusive-design-lab .work-detail__finding-visual img {
   display: block;
   width: 100%;
   height: auto;
@@ -15831,7 +15835,9 @@ body.page-inclusive-design-lab .work-detail__accuracy-visual img {
 }
 
 body.page-inclusive-lab .work-detail__usability-finding--ai-accuracy,
-body.page-inclusive-design-lab .work-detail__usability-finding--ai-accuracy {
+body.page-inclusive-design-lab .work-detail__usability-finding--ai-accuracy,
+body.page-inclusive-lab .work-detail__usability-finding--tactile,
+body.page-inclusive-design-lab .work-detail__usability-finding--tactile {
   gap: clamp(20px, 3vh, 28px);
 }
 
