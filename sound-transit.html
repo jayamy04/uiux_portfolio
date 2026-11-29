@@ -18,7 +18,7 @@
   <link rel="stylesheet" href="assets/css/agina-icons.css">
   <link rel="stylesheet" href="assets/css/meanmenu.css">
   <link rel="stylesheet" href="assets/css/main.css">
-  <link rel="stylesheet" href="assets/css/site-editorial.css?v=20261117notoc">
+  <link rel="stylesheet" href="assets/css/site-editorial.css?v=20261128st">
 
   <script>
     (function () {
@@ -152,7 +152,7 @@
               <h1 class="work-detail__title tj-fade" data-on-scroll="0" data-delay=".04">
                 <span class="work-detail__title-line" data-work-detail-title>Sound Transit Website Redesign</span>
               </h1>
-              <dl class="work-detail__meta tj-fade" data-on-scroll="0" data-delay=".12">
+              <dl class="work-detail__meta work-detail__meta--extended tj-fade" data-on-scroll="0" data-delay=".12">
                 <div class="work-detail__meta-item">
                   <dt>Team</dt>
                   <dd>Aashika Ashok, Amy Lee, Catherine Pan, Jane Guo</dd>
@@ -163,11 +163,11 @@
                 </div>
                 <div class="work-detail__meta-item">
                   <dt>Focus</dt>
-                  <dd>Information architecture redesign</dd>
+                  <dd>Information architecture · soundtransit.org</dd>
                 </div>
                 <div class="work-detail__meta-item">
                   <dt>Methods</dt>
-                  <dd>Card sorting · Usability testing · Stakeholder interviews · Research report &amp; presentation</dd>
+                  <dd>Card sorting · Usability testing · Stakeholder interviews</dd>
                 </div>
               </dl>
               <div class="work-detail__actions tj-fade" data-on-scroll="0" data-delay=".16">
@@ -178,850 +178,159 @@
               </div>
             </div>
           </header>
-          <section class="work-detail__section" aria-labelledby="sound-transit-background-heading">
+
+          <section class="work-detail__section" aria-labelledby="st-background-heading">
             <div class="work-detail__inner">
-              <h2 id="sound-transit-background-heading" class="work-detail__heading tj-fade" data-on-scroll="0">Background</h2>
+              <h2 id="st-background-heading" class="work-detail__heading tj-fade" data-on-scroll="0">Background</h2>
               <div class="work-detail__prose tj-fade" data-on-scroll="0" data-delay=".04">
-                <p>As Sound Transit grows, so do the information needs of the public, who range in audience type from passengers to business partners, to community members. ST has considered opportunities to improve the experience for users of soundtransit.org through a site refresh, including how to streamline the experience for the varied audiences that we serve. While discussions have taken place regarding the re-architecting of specific sections of the website, Sound Transit has not looked holistically at the discoverability of content under the existing navigation structure.</p>
-                <p>By partnering with a capstone team at UW HCDE, ST aims to gather data to inform a re-design effort and receive recommendations on how to modernize</p>
+                <p>As Sound Transit grows, so do the information needs of the public — passengers, partners, and community members. The agency had talked about refreshing parts of soundtransit.org, but it had not looked holistically at how discoverable content was under the existing navigation.</p>
+                <p>Our UW HCDE capstone team partnered with Sound Transit’s digital web team to gather evidence for a site-wide redesign. The core question was: how should soundtransit.org organize content so different audiences can find what they need — especially riders trying to plan a trip, check schedules, or understand alerts?</p>
               </div>
             </div>
           </section>
-          <section class="work-detail__section" aria-labelledby="sound-transit-goals-heading">
+
+          <section class="work-detail__section" aria-labelledby="st-method-heading">
             <div class="work-detail__inner">
-              <h2 id="sound-transit-goals-heading" class="work-detail__heading tj-fade" data-on-scroll="0">Goals</h2>
-              <ol class="work-detail__goals tj-fade" data-on-scroll="0" data-delay=".04" role="list" aria-labelledby="sound-transit-goals-heading">
-                <li class="work-detail__goal">
-                  <span class="work-detail__goal-badge" aria-hidden="true">Goal 1</span>
-                  <p class="work-detail__goal-text">Assess the discoverability of content under the existing IA</p>
-                </li>
-                <li class="work-detail__goal">
-                  <span class="work-detail__goal-badge" aria-hidden="true">Goal 2</span>
-                  <p class="work-detail__goal-text">Understand how to better organize content to meet different audience needs, such as the UX of passengers, board members, partners, contractors and community members.</p>
-                </li>
-                <li class="work-detail__goal">
-                  <span class="work-detail__goal-badge" aria-hidden="true">Goal 3</span>
-                  <p class="work-detail__goal-text">Inform the roadmap of a site-wide re-design</p>
-                </li>
-                <li class="work-detail__goal">
-                  <span class="work-detail__goal-badge" aria-hidden="true">Goal 4</span>
-                  <p class="work-detail__goal-text">Develop user personas/ segments for soundtransit.org, and considerations for how to incorporate these personas into design practices</p>
-                </li>
-              </ol>
-            </div>
-          </section>
-          <section class="work-detail__section" aria-labelledby="sound-transit-stakeholders-heading">
-            <div class="work-detail__inner">
-              <h2 id="sound-transit-stakeholders-heading" class="work-detail__heading tj-fade" data-on-scroll="0">Stakeholders</h2>
+              <h2 id="st-method-heading" class="work-detail__heading tj-fade" data-on-scroll="0">Method and Reasoning</h2>
               <div class="work-detail__prose tj-fade" data-on-scroll="0" data-delay=".04">
-                <ul>
-                  <li>VEDD (Video, Editorial, Digital and Design)</li>
-                  <li>Research</li>
-                  <li>IT Development team</li>
-                  <li>Strategic Comms</li>
-                </ul>
+                <p>We used three methods that build on each other. First, an open card sort with 50 participants showed how people naturally group transit information — and whether rider, business, and community content should live in different places.</p>
+                <p>Then we ran moderated usability tests with 6 participants (mostly mobile) using think aloud. Sessions covered trip planning, schedules, alerts, destinations, fares, and expansion content, so we could see where the current IA lost people in real tasks.</p>
+                <p>Finally, stakeholder interviews with people who maintain and support the site helped us understand editorial constraints, alert systems, and what “good” would need to look like operationally — not just for riders, but for the teams who update the site every day.</p>
               </div>
             </div>
           </section>
-<section class="work-detail__section" aria-labelledby="sound-transit-card-sorting-heading">
+
+          <section class="work-detail__section work-detail__section--fav-moment" aria-labelledby="st-favorite-moment-heading">
             <div class="work-detail__inner">
-              <h2 id="sound-transit-card-sorting-heading" class="work-detail__heading tj-fade" data-on-scroll="0">Website Redesign Card Sorting</h2>
-
-              <h3 class="work-detail__kicker tj-fade" data-on-scroll="0" data-delay=".04" id="sound-transit-card-sorting-goal-heading">Goal</h3>
+              <h2 id="st-favorite-moment-heading" class="work-detail__heading tj-fade" data-on-scroll="0">Favorite Research Moment</h2>
               <div class="work-detail__prose tj-fade" data-on-scroll="0" data-delay=".04">
-                <p>Understand how riders naturally group and label transit information when using the Sound Transit website. The findings will inform improvements to information architecture, navigation clarity, and discoverability of key tasks. If users clearly bucket business/ community/ rider content</p>
-                <p><strong>Participants:</strong> 50</p>
+                <p>My favorite moment came when a participant tried to plan a trip by typing a landmark — “Westlake” — into the trip planner. Nothing useful came back, because the tool expected station names, not destinations. They said they would just open Google Maps instead.</p>
+                <p>That moment stuck with me because it showed the gap between what the site offers and what riders actually try to do. The website was being compared to map apps that answer “when do I leave?” in one step — and losing.</p>
               </div>
-
-              <h3 class="work-detail__kicker tj-fade" data-on-scroll="0" data-delay=".08" id="sound-transit-card-sorting-screener-heading">Screener Questions</h3>
-              <div class="work-detail__prose work-detail__prose--survey tj-fade" data-on-scroll="0" data-delay=".08">
-                <p>Thanks for accepting our invitation, before you start please answer this 2 min questionnaire to see if you qualify for this test.</p>
-
-                <div class="work-detail__survey-question">
-                  <p>What is your age?</p>
-                  <ul class="work-detail__survey-options work-detail__survey-options--radio">
-                    <li>Under 18 <span class="work-detail__screener-tag">[Reject]</span></li>
-                    <li>18–24 <span class="work-detail__screener-tag">[Advance]</span></li>
-                    <li>25–34 <span class="work-detail__screener-tag">[Advance]</span></li>
-                    <li>35–44 <span class="work-detail__screener-tag">[Advance]</span></li>
-                    <li>45–54 <span class="work-detail__screener-tag">[Advance]</span></li>
-                    <li>55–64 <span class="work-detail__screener-tag">[Advance]</span></li>
-                    <li>65 or older <span class="work-detail__screener-tag">[Advance]</span></li>
-                  </ul>
-                </div>
-
-                <article class="work-detail__survey-part">
-                  <header class="work-detail__survey-part-header">
-                    <h4 class="work-detail__kicker" id="sound-transit-card-sorting-test1-heading">test 1: Seattle Residents/Regular Riders/Familiar with Website</h4>
-                  </header>
-                  <div class="work-detail__survey-part-body">
-                    <div class="work-detail__survey-question">
-                      <p>Where do you currently live?</p>
-                      <ul class="work-detail__survey-options work-detail__survey-options--radio">
-                        <li>Seattle <span class="work-detail__screener-tag">[May Select]</span></li>
-                        <li>Greater Seattle area (e.g., Bellevue, Tacoma, Everett) <span class="work-detail__screener-tag">[May Select]</span></li>
-                        <li>Washington state (outside Puget Sound region) <span class="work-detail__screener-tag">[Reject]</span></li>
-                        <li>Outside of Washington state <span class="work-detail__screener-tag">[Reject]</span></li>
-                      </ul>
-                    </div>
-                    <div class="work-detail__survey-question">
-                      <p>How often do you use Sound Transit services (Link light rail, Sounder train, ST Express bus)?</p>
-                      <ul class="work-detail__survey-options work-detail__survey-options--radio">
-                        <li>Daily <span class="work-detail__screener-tag">[Accept]</span></li>
-                        <li>Weekly <span class="work-detail__screener-tag">[Accept]</span></li>
-                        <li>Monthly <span class="work-detail__screener-tag">[Accept]</span></li>
-                        <li>A few times per year <span class="work-detail__screener-tag">[Reject]</span></li>
-                        <li>Once <span class="work-detail__screener-tag">[Reject]</span></li>
-                        <li>Never <span class="work-detail__screener-tag">[Reject]</span></li>
-                      </ul>
-                    </div>
-                    <div class="work-detail__survey-question">
-                      <p>Please let us know what websites you have accessed in the past.</p>
-                      <ul class="work-detail__survey-options work-detail__survey-options--checkbox">
-                        <li>https://www.soundtransit.org/ <span class="work-detail__screener-tag">[May Select]</span></li>
-                        <li>https://www.seattle.gov/transportation <span class="work-detail__screener-tag">[May Select]</span></li>
-                        <li>https://www.myorca.com/ <span class="work-detail__screener-tag">[May Select]</span></li>
-                        <li>None of the above <span class="work-detail__screener-tag">[Reject]</span></li>
-                      </ul>
-                    </div>
-                  </div>
-                </article>
-
-                <article class="work-detail__survey-part">
-                  <header class="work-detail__survey-part-header">
-                    <h4 class="work-detail__kicker" id="sound-transit-card-sorting-test2-heading">test 2: Non-Seattle Residents/Non-riders/Not Familiar with Website</h4>
-                  </header>
-                  <div class="work-detail__survey-part-body">
-                    <div class="work-detail__survey-question">
-                      <p>Where do you currently live?</p>
-                      <ul class="work-detail__survey-options work-detail__survey-options--radio">
-                        <li>Seattle <span class="work-detail__screener-tag">[Reject]</span></li>
-                        <li>Greater Seattle area (e.g., Bellevue, Tacoma, Everett) <span class="work-detail__screener-tag">[Reject]</span></li>
-                        <li>Washington state (outside Puget Sound region) <span class="work-detail__screener-tag">[May Select]</span></li>
-                        <li>Outside of Washington state <span class="work-detail__screener-tag">[May Select]</span></li>
-                      </ul>
-                    </div>
-                    <div class="work-detail__survey-question">
-                      <p>How often do you use Sound Transit services (Link light rail, Sounder train, ST Express bus)?</p>
-                      <ul class="work-detail__survey-options work-detail__survey-options--radio">
-                        <li>Daily <span class="work-detail__screener-tag">[Reject]</span></li>
-                        <li>Weekly <span class="work-detail__screener-tag">[Reject]</span></li>
-                        <li>Monthly <span class="work-detail__screener-tag">[Reject]</span></li>
-                        <li>A few times per year <span class="work-detail__screener-tag">[Accept]</span></li>
-                        <li>Once <span class="work-detail__screener-tag">[Accept]</span></li>
-                        <li>Never <span class="work-detail__screener-tag">[Accept]</span></li>
-                      </ul>
-                    </div>
-                    <div class="work-detail__survey-question">
-                      <p>Please let us know what websites you have accessed in the past.</p>
-                      <ul class="work-detail__survey-options work-detail__survey-options--checkbox">
-                        <li>https://www.soundtransit.org/ <span class="work-detail__screener-tag">[Reject]</span></li>
-                        <li>https://www.seattle.gov/transportation <span class="work-detail__screener-tag">[May Select]</span></li>
-                        <li>https://www.myorca.com/ <span class="work-detail__screener-tag">[May Select]</span></li>
-                        <li>None of the above <span class="work-detail__screener-tag">[May Select]</span></li>
-                      </ul>
-                    </div>
-                  </div>
-                </article>
-              </div>
-
-              <h3 class="work-detail__kicker tj-fade" data-on-scroll="0" data-delay=".1" id="sound-transit-card-sorting-instructions-heading">Card Sorting Instructions</h3>
-              <div class="work-detail__prose tj-fade" data-on-scroll="0" data-delay=".1">
-                <p>Now you will be presented with a set of Cards that you will need to associate with the "Category" you think best matches the word/phrase.</p>
-                <p>There are no right or wrong answers — we are interested in how you naturally organize information.</p>
-              </div>
-
-              <h3 class="work-detail__kicker tj-fade" data-on-scroll="0" data-delay=".12" id="sound-transit-card-sorting-cards-heading">Card Sorting Cards</h3>
-              <ul class="work-detail__card-sort-list tj-fade" data-on-scroll="0" data-delay=".12" role="list" aria-labelledby="sound-transit-card-sorting-cards-heading">
-                <li>Find Schedule</li>
-                <li>Route finder</li>
-                <li>Stop or station finder</li>
-                <li>Trip planner</li>
-                <li>Service alerts</li>
-                <li>Pay instructions</li>
-                <li>Ride instructions</li>
-                <li>Current and future maps</li>
-                <li>Board of Directors</li>
-                <li>Expansion</li>
-                <li>Safety and security</li>
-                <li>Popular destinations instructions</li>
-                <li>Performance data and metrics</li>
-                <li>About us</li>
-                <li>News</li>
-                <li>Events</li>
-                <li>Panels and committees</li>
-                <li>Civil rights, equity, and inclusion</li>
-                <li>Jobs</li>
-                <li>Environment and sustainability</li>
-                <li>History</li>
-                <li>Funding</li>
-                <li>Financial sustainability</li>
-                <li>Current projects</li>
-                <li>Progress report</li>
-                <li>Building and planning</li>
-                <li>Vibrant and attractive stations</li>
-                <li>Help and contacts</li>
-                <li>Frequently asked questions</li>
-                <li>Translation services</li>
-                <li>Feedback</li>
-                <li>Lost and found</li>
-                <li>Business and Contracting Opportunities</li>
-                <li>Blog Posts</li>
-                <li>Shop</li>
-              </ul>
+              <figure class="work-detail__quote tj-fade" data-on-scroll="0" data-delay=".08">
+                <blockquote>
+                  <p>"I typed 'Westlake' and nothing useful came up — I would just use Google Maps for this."</p>
+                </blockquote>
+                <figcaption class="work-detail__quote-caption">Usability participant</figcaption>
+              </figure>
             </div>
           </section>
-<section class="work-detail__section" aria-labelledby="sound-transit-usability-heading">
+
+          <section class="work-detail__section" aria-labelledby="st-findings-heading">
             <div class="work-detail__inner">
-              <h2 id="sound-transit-usability-heading" class="work-detail__heading tj-fade" data-on-scroll="0">Website Redesign Usability Testing</h2>
+              <h2 id="st-findings-heading" class="work-detail__heading tj-fade" data-on-scroll="0">Findings</h2>
 
-              <h3 class="work-detail__kicker tj-fade" data-on-scroll="0" data-delay=".04" id="sound-transit-usability-background-heading">Background</h3>
-              <div class="work-detail__prose tj-fade" data-on-scroll="0" data-delay=".04">
-                <p>We are conducting user interviews to better understand how riders navigate the Sound Transit website, what information they prioritize, and where they experience confusion when navigating the website.</p>
-                <p>Our prior research methods have provided strong behavioral and structural insights:</p>
-                <ul>
-                  <li>GA4 analysis revealed common user paths and drop-off points</li>
-                  <li>Heuristic evaluation identified usability issues</li>
-                  <li>Content audit clarified key user groups and their Jobs-to-Be-Done (JTBD)</li>
-                  <li>Competitive analysis highlighted how similar transit systems organize content</li>
-                  <li>Card sorting revealed users' mental models for grouping information</li>
-                </ul>
-                <p>However, these methods do not fully explain why users behave the way they do or how they interpret the current information architecture. User interviews will provide deeper insight into users' mental models, expectations, and pain points which will help us redesign the IA.</p>
-              </div>
-
-              <h3 class="work-detail__kicker tj-fade" data-on-scroll="0" data-delay=".06" id="sound-transit-usability-goals-heading">Research Goals</h3>
-              <div class="work-detail__prose tj-fade" data-on-scroll="0" data-delay=".06">
-                <ul>
-                  <li>Understand how users conceptualize and navigate transit-related information</li>
-                  <li>Identify mismatches between user mental models and the current IA</li>
-                  <li>Discover key pain points, confusion points, and navigation breakdowns</li>
-                  <li>Understand what information users prioritize and expect to find easily</li>
-                  <li>Learn how users approach common tasks (e.g., trip planning, fares, service updates)</li>
-                  <li>Validate and contextualize findings from GA4, card sorting, and heuristic evaluation</li>
-                </ul>
-              </div>
-
-              <h3 class="work-detail__kicker tj-fade" data-on-scroll="0" data-delay=".08" id="sound-transit-usability-questions-heading">Research Questions</h3>
-              <ol class="work-detail__research-questions tj-fade" data-on-scroll="0" data-delay=".08" role="list" aria-labelledby="sound-transit-usability-questions-heading">
-                <li class="work-detail__research-question">
-                  <span class="work-detail__research-question-num" aria-hidden="true">01</span>
-                  <p class="work-detail__research-question-text">What are the most common tasks users come to the website to complete, and what information are they looking for?</p>
-                </li>
-                <li class="work-detail__research-question">
-                  <span class="work-detail__research-question-num" aria-hidden="true">02</span>
-                  <p class="work-detail__research-question-text">Which tasks are easiest for users to complete, and which are the most difficult? How do users currently work around any challenges?</p>
-                </li>
-                <li class="work-detail__research-question">
-                  <span class="work-detail__research-question-num" aria-hidden="true">03</span>
-                  <p class="work-detail__research-question-text">Where do users experience the most confusion or friction, and where do they experience the least?</p>
-                </li>
-                <li class="work-detail__research-question">
-                  <span class="work-detail__research-question-num" aria-hidden="true">04</span>
-                  <p class="work-detail__research-question-text">What terminology or labels are most clear to users, and which ones cause the most confusion?</p>
-                </li>
-                <li class="work-detail__research-question">
-                  <span class="work-detail__research-question-num" aria-hidden="true">05</span>
-                  <p class="work-detail__research-question-text">What aspects of the current site structure are working well, if any?</p>
-                </li>
-              </ol>
-
-              <h3 class="work-detail__kicker tj-fade" data-on-scroll="0" data-delay=".1" id="sound-transit-usability-target-heading">Target User Groups</h3>
-              <div class="work-detail__prose tj-fade" data-on-scroll="0" data-delay=".1">
-                <ul>
-                  <li>Frequent Sound Transit Riders</li>
-                  <li>At least 18 years old</li>
-                </ul>
-              </div>
-
-              <h3 class="work-detail__kicker tj-fade" data-on-scroll="0" data-delay=".12" id="sound-transit-usability-method-heading">Research Method and Setup</h3>
-              <div class="work-detail__prose tj-fade" data-on-scroll="0" data-delay=".12">
-                <p>Semi-structured user interviews (30–45 minutes)</p>
-                <h4 class="work-detail__kicker" id="sound-transit-usability-setup-heading">Setup</h4>
-                <p><strong>Sample size:</strong> 6 participants</p>
-                <p><strong>Recruitment:</strong></p>
-                <ul>
-                  <li>UW HCDE students from capstone class</li>
-                </ul>
-                <p><strong>Format:</strong></p>
-                <ul>
-                  <li>Remote (Zoom) or in-person sessions</li>
-                  <li>Recording with participant consent</li>
-                </ul>
-              </div>
-
-              <h3 class="work-detail__kicker tj-fade" data-on-scroll="0" data-delay=".13" id="sound-transit-usability-protocol-heading">Testing Protocol</h3>
-              <div class="work-detail__prose work-detail__interview-guide tj-fade" data-on-scroll="0" data-delay=".13">
-                <article class="interview-guide__block interview-guide__block--intro">
-                  <header class="interview-guide__block-header">
-                    <h3 class="work-detail__kicker" id="sound-transit-usability-opening-heading">Opening</h3>
-                  </header>
-                  <div class="interview-guide__block-body">
-                    <p>Hi [name], thanks so much for joining me today. My name is [your name] and I'm a UX researcher working on a project with Sound Transit. Today we're looking at their website — specifically, how easy it is for people to find what they need.</p>
-                    <p>I want to be clear: we are testing the website, not you. There are no right or wrong answers. If you get confused or stuck, that is actually useful information for us.</p>
-                    <p>Please think out loud as you go — just narrate what you're looking at, what you're thinking, and what you expect to happen. It helps us understand your experience.</p>
-                    <p>We'll be recording the session today for research purposes only. The recording won't be shared outside the research team. Do you have any questions before we get started?</p>
-                  </div>
-                </article>
-
-                <article class="interview-guide__block">
-                  <header class="interview-guide__block-header">
-                    <h3 class="work-detail__kicker" id="sound-transit-usability-pre-interview-heading">Pre-Interview Questions</h3>
-                  </header>
-                  <div class="interview-guide__block-body">
-                    <ol class="interview-guide__list">
-                      <li class="interview-guide__item">
-                        <p class="interview-guide__question">How often do you use the Sound Transit website, and what do you typically use it for?</p>
-                      </li>
-                      <li class="interview-guide__item">
-                        <p class="interview-guide__question">Can you walk me through a recent time you used it? What were you trying to do?</p>
-                      </li>
-                      <li class="interview-guide__item">
-                        <p class="interview-guide__question">What other tools or technologies do you use to get around, if any?</p>
-                      </li>
-                    </ol>
-                  </div>
-                </article>
-
-                <article class="interview-guide__block">
-                  <header class="interview-guide__block-header">
-                    <h3 class="work-detail__kicker" id="sound-transit-usability-scenarios-heading">Scenarios</h3>
-                  </header>
-                  <div class="interview-guide__block-body">
-                    <h4 class="work-detail__kicker" id="sound-transit-usability-rider-scenarios-heading">Your Own Experience as a Rider</h4>
-                    <p>These next scenarios are about your own experience using the website.</p>
-                    <ol class="interview-guide__list">
-                      <li class="interview-guide__item">
-                        <p class="interview-guide__question">You need to get to SeaTac Airport before 1pm tomorrow. How would you plan that trip?</p>
-                        <div class="interview-guide__prompt">
-                          <p class="interview-guide__question">What made you start there?</p>
-                        </div>
-                        <div class="interview-guide__prompt">
-                          <p class="interview-guide__question">Was there anything that wasn't where you expected it to be?</p>
-                        </div>
-                      </li>
-                      <li class="interview-guide__item">
-                        <p class="interview-guide__question">You want to check the schedule for the 1 Line running between Lynnwood and Federal Way. How would you find that?</p>
-                        <div class="interview-guide__prompt">
-                          <p class="interview-guide__question">Did the labels or names used on the site match what you expected?</p>
-                        </div>
-                        <div class="interview-guide__prompt">
-                          <p class="interview-guide__question">Was there anything confusing about how the schedules were organized?</p>
-                        </div>
-                      </li>
-                      <li class="interview-guide__item">
-                        <p class="interview-guide__question">It's winter and you've been hearing about snow and storms next week, and you want to know if it will affect your travel. How would you find out, and how would you make sure you're notified if something changes?</p>
-                        <div class="interview-guide__prompt">
-                          <p class="interview-guide__question">Was anything unclear about how to stay up to date on service disruptions?</p>
-                        </div>
-                      </li>
-                      <li class="interview-guide__item">
-                        <p class="interview-guide__question">You're waiting at a bus stop for Route 542 toward Bellevue and the bus hasn't shown up when expected. Using the website, how would you check whether there are any delays or alerts affecting that route?</p>
-                        <div class="interview-guide__prompt">
-                          <p class="interview-guide__question">Was the information you found what you were looking for?</p>
-                        </div>
-                        <div class="interview-guide__prompt">
-                          <p class="interview-guide__question">How does this compare to what you normally do when a bus is late?</p>
-                        </div>
-                      </li>
-                      <li class="interview-guide__item">
-                        <p class="interview-guide__question">You heard Sound Transit is planning to extend light rail to Everett and West Seattle. Where would you go to learn more about the status of those projects and what the timeline looks like?</p>
-                        <div class="interview-guide__prompt">
-                          <p class="interview-guide__question">Did the website make it clear where to find this information? What would have made it easier?</p>
-                        </div>
-                      </li>
-                    </ol>
-
-                    <h4 class="work-detail__kicker" id="sound-transit-usability-new-rider-scenarios-heading">Helping Someone New to Sound Transit</h4>
-                    <p>Now imagine a friend is visiting Seattle for the first time and wants to use Sound Transit to get around. You're helping them navigate the website.</p>
-                    <ol class="interview-guide__list">
-                      <li class="interview-guide__item">
-                        <p class="interview-guide__question">Your friend is arriving at Sea-Tac Airport and wants to take transit to get to downtown Seattle. Where would you show them on the website to help them figure out how?</p>
-                        <div class="interview-guide__prompt">
-                          <p class="interview-guide__question">Was the information easy to find for someone who has never taken the transit?</p>
-                        </div>
-                        <div class="interview-guide__prompt">
-                          <p class="interview-guide__question">Is there anything you wish the site had made clearer?</p>
-                        </div>
-                      </li>
-                      <li class="interview-guide__item">
-                        <p class="interview-guide__question">Your friend wants to understand how to pay — things like whether they need a card, how much it costs, and how to add money. Where would you show them on the website?</p>
-                        <div class="interview-guide__prompt">
-                          <p class="interview-guide__question">Was anything confusing about the payment information?</p>
-                        </div>
-                      </li>
-                      <li class="interview-guide__item">
-                        <p class="interview-guide__question">Your friend wants to explore the city and is wondering where transit can actually take them. How would you help them discover popular destinations using the website?</p>
-                        <div class="interview-guide__prompt">
-                          <p class="interview-guide__question">Did you find what you were looking for, or did you expect something different?</p>
-                        </div>
-                      </li>
-                      <li class="interview-guide__item">
-                        <p class="interview-guide__question">Your friend wants to know what to expect when riding — things like what's allowed on board and what amenities are available at stations. Where would you look?</p>
-                        <div class="interview-guide__prompt">
-                          <p class="interview-guide__question">Did the section names on the site match what you expected?</p>
-                        </div>
-                        <div class="interview-guide__prompt">
-                          <p class="interview-guide__question">Was there anything you think your friend would still be left wondering after visiting this page?</p>
-                        </div>
-                      </li>
-                    </ol>
-
-                    <h4 class="work-detail__kicker" id="sound-transit-usability-beyond-riding-heading">Beyond Riding</h4>
-                    <p>A couple more scenarios — these are about other things people sometimes come to the Sound Transit website for.</p>
-                    <ol class="interview-guide__list">
-                      <li class="interview-guide__item">
-                        <p class="interview-guide__question">Please go to the System Performance Tracker page. Take a moment to look around — what do you notice? What do you think this page is for?</p>
-                        <p class="interview-guide__question">Then, find the "Ridership" link and click on it. What do you see?</p>
-                        <div class="interview-guide__prompt">
-                          <p class="interview-guide__question">Is this what you expected to find here?</p>
-                        </div>
-                      </li>
-                      <li class="interview-guide__item">
-                        <p class="interview-guide__question">Imagine you run a small construction consulting business. You are curious whether there are opportunities to work with Sound Transit — for example, as a vendor or contractor. Where would you go to find that information?</p>
-                        <div class="interview-guide__prompt">
-                          <p class="interview-guide__question">Did the website make it clear where to find this information? What would have made it easier?</p>
-                        </div>
-                      </li>
-                    </ol>
-                  </div>
-                </article>
-
-                <article class="interview-guide__block interview-guide__block--closing">
-                  <header class="interview-guide__block-header">
-                    <h3 class="work-detail__kicker" id="sound-transit-usability-reflection-heading">Reflection</h3>
-                  </header>
-                  <div class="interview-guide__block-body">
-                    <ol class="interview-guide__list">
-                      <li class="interview-guide__item">
-                        <p class="interview-guide__question">Were there any moments where you were not sure what to do next?</p>
-                      </li>
-                      <li class="interview-guide__item">
-                        <p class="interview-guide__question">What worked well for you, if anything?</p>
-                      </li>
-                      <li class="interview-guide__item">
-                        <p class="interview-guide__question">Were there any moments when you felt stuck? What would have helped you move forward?</p>
-                      </li>
-                      <li class="interview-guide__item">
-                        <p class="interview-guide__question">Based on what you saw today, what is the one thing you would most want to improve about the website?</p>
-                      </li>
-                      <li class="interview-guide__item">
-                        <p class="interview-guide__question">Is there anything else you would like to share that we have not asked about?</p>
-                      </li>
-                    </ol>
-                  </div>
-                </article>
-              </div>
-
-              <h3 class="work-detail__kicker tj-fade" data-on-scroll="0" data-delay=".14" id="sound-transit-usability-findings-heading">Findings</h3>
               <div class="work-detail__usability-findings">
                 <div class="work-detail__usability-findings-group">
-                  <h3 class="work-detail__kicker tj-fade" data-on-scroll="0" data-delay=".14" id="st-usability-findings-navigation-heading">Navigation &amp; Information Architecture</h3>
+                  <div class="work-detail__prose tj-fade" data-on-scroll="0" data-delay=".04">
+                    <p>Across card sorting, usability tests, and stakeholder interviews, a few patterns kept showing up.</p>
+                  </div>
 
-                  <article class="work-detail__usability-finding tj-fade" data-on-scroll="0" data-delay=".15">
+                  <article class="work-detail__usability-finding tj-fade" data-on-scroll="0" data-delay=".08">
                     <div class="work-detail__prose">
-                      <p>Across six moderated sessions (one desktop, five mobile), participants consistently described primary navigation as hidden behind too many clicks and nested submenus. When browsing failed, nearly all turned to the site search bar as a fallback — often successfully, but only after abandoning the menu structure.</p>
-                      <p>Section naming mismatched mental models: rider-facing tasks buried under labels like "Get to know us" sent participants down the wrong paths. On mobile, the long side navigation was occasionally helpful for scanning, but its depth reinforced the sense that key tasks were not surfaced at the top level.</p>
-                    </div>
-                    <figure class="work-detail__quote">
-                      <blockquote>
-                        <p>"I keep opening menus and submenus — it feels like everything I actually need is two or three clicks deeper than it should be."</p>
-                      </blockquote>
-                      <figcaption class="work-detail__quote-caption">P2 (Mobile) — browsing the site menu</figcaption>
-                    </figure>
-                  </article>
-                </div>
-
-                <div class="work-detail__usability-findings-group">
-                  <h3 class="work-detail__kicker tj-fade" data-on-scroll="0" data-delay=".16" id="st-usability-findings-trip-planning-heading">Plan Your Trip</h3>
-
-                  <article class="work-detail__usability-finding tj-fade" data-on-scroll="0" data-delay=".17">
-                    <div class="work-detail__prose">
-                      <p>Trip planning showed mixed success. Some participants completed airport and downtown routing easily; others hit errors, unclear loading states, or gave up on mobile. Dense instructional text and announcement-style modules that resembled buttons added friction before participants reached actionable results.</p>
-                      <p>Location search failed for common place-name variants — Westlake, SeaTac, downtown Seattle — because the tool expects station names rather than destinations or landmarks. Participants wanted Google Maps– or Apple Maps–style landmark search. When real-time updates, cost estimates, or walking directions appeared, participants valued them — but button loading and error states were often ambiguous.</p>
-                      <p>Saving a route as PDF was not useful; participants wanted to save a trip for when they were actually leaving.</p>
+                      <p><strong>First, primary navigation buried the tasks people came for.</strong></p>
+                      <p>Participants described menus as too deep and section names that did not match their mental models. When browsing failed, most fell back to site search — often successfully, but only after abandoning the navigation. Stakeholders who support riders echoed the same pain: schedules and key rider info took too many clicks to reach.</p>
                     </div>
                     <div class="work-detail__usability-quotes">
                       <figure class="work-detail__quote">
                         <blockquote>
-                          <p>"I typed 'Westlake' and nothing useful came up — I would just use Google Maps for this."</p>
+                          <p>"I keep opening menus and submenus — it feels like everything I actually need is two or three clicks deeper than it should be."</p>
                         </blockquote>
-                        <figcaption class="work-detail__quote-caption">P4 (Mobile) — helping a friend from SeaTac to downtown</figcaption>
+                        <figcaption class="work-detail__quote-caption">Usability participant</figcaption>
                       </figure>
+                    </div>
+                  </article>
+
+                  <article class="work-detail__usability-finding tj-fade" data-on-scroll="0" data-delay=".12">
+                    <div class="work-detail__prose">
+                      <p><strong>Then, trip planning and schedules did not match how people search.</strong></p>
+                      <p>Landmark and place-name search failed for common destinations. Schedule tables felt dense and hard to scan on mobile, and the homepage “schedule” area often surfaced alerts instead of times — setting the wrong expectation before people even reached timetables.</p>
+                    </div>
+                    <div class="work-detail__usability-quotes">
                       <figure class="work-detail__quote">
                         <blockquote>
-                          <p>"I don't want a PDF — I want to come back tomorrow and still see my trip."</p>
+                          <p>"I thought this would show me when the next train comes — but it's just alerts."</p>
                         </blockquote>
-                        <figcaption class="work-detail__quote-caption">P1 (Desktop) — planning a trip to SeaTac</figcaption>
+                        <figcaption class="work-detail__quote-caption">Usability participant</figcaption>
+                      </figure>
+                    </div>
+                  </article>
+
+                  <article class="work-detail__usability-finding tj-fade" data-on-scroll="0" data-delay=".16">
+                    <div class="work-detail__prose">
+                      <p><strong>Also, alerts and destinations were hard to act on.</strong></p>
+                      <p>Alert pages read more like articles than riding guidance, and popular destinations were tough to find without search. Participants wanted route-filtered alerts and clearer paths to places like Pike Place or the Space Needle — not stadium-heavy content buried under unexpected labels.</p>
+                    </div>
+                    <div class="work-detail__usability-quotes">
+                      <figure class="work-detail__quote">
+                        <blockquote>
+                          <p>"I just want to know if my bus is delayed — this page feels like a blog post."</p>
+                        </blockquote>
+                        <figcaption class="work-detail__quote-caption">Usability participant</figcaption>
+                      </figure>
+                    </div>
+                  </article>
+
+                  <article class="work-detail__usability-finding tj-fade" data-on-scroll="0" data-delay=".2">
+                    <div class="work-detail__prose">
+                      <p><strong>Still, some areas worked well.</strong></p>
+                      <p>System expansion content was among the easiest to find, and the expansion map got consistent praise. Payment information was generally findable once people knew where to look. The site’s limits were less about missing content and more about how that content was structured and labeled.</p>
+                    </div>
+                    <div class="work-detail__usability-quotes">
+                      <figure class="work-detail__quote">
+                        <blockquote>
+                          <p>"The map is actually really helpful — I could see Everett and West Seattle right away."</p>
+                        </blockquote>
+                        <figcaption class="work-detail__quote-caption">Usability participant</figcaption>
                       </figure>
                     </div>
                   </article>
                 </div>
-
-                <div class="work-detail__usability-findings-group">
-                  <h3 class="work-detail__kicker tj-fade" data-on-scroll="0" data-delay=".18" id="st-usability-findings-schedules-heading">Find Schedule &amp; the 1 Line</h3>
-
-                  <article class="work-detail__usability-finding tj-fade" data-on-scroll="0" data-delay=".19">
-                    <div class="work-detail__prose">
-                      <p>The homepage schedule widget surfaced alerts rather than schedules, setting the wrong expectation before participants even reached timetable content. Schedule tables felt overwhelming — dense columns of numbers, horizontal scroll on mobile, and PDF downloads that read as outdated.</p>
-                      <p>Direction labels confused non-local riders: northbound/southbound did not map cleanly to toward Lynnwood or Federal Way. Line icons offered little help without local knowledge. Some participants preferred a point-to-point schedule view over scanning full-line tables.</p>
-                    </div>
-                    <figure class="work-detail__quote">
-                      <blockquote>
-                        <p>"I thought this would show me when the next train comes — but it's just alerts."</p>
-                      </blockquote>
-                      <figcaption class="work-detail__quote-caption">P1 (Desktop) — finding the 1 Line schedule</figcaption>
-                    </figure>
-                  </article>
-                </div>
-
-                <div class="work-detail__usability-findings-group">
-                  <h3 class="work-detail__kicker tj-fade" data-on-scroll="0" data-delay=".2" id="st-usability-findings-alerts-heading">Alerts &amp; Service Disruptions</h3>
-
-                  <article class="work-detail__usability-finding tj-fade" data-on-scroll="0" data-delay=".21">
-                    <div class="work-detail__prose">
-                      <p>Homepage alerts were not consistently clickable and were easy to confuse with general announcements. Alert detail pages read like articles rather than actionable riding guidance — too many clicks to reach route-specific impact, with subscribe and plus buttons buried below long copy.</p>
-                      <p>Unrelated positive alerts (e.g., Crosslake project news) appeared alongside service disruptions and added noise. Participants wanted route-filtered alerts and text subscriptions, but raised concerns about relevance if notifications were not scoped to lines they actually ride.</p>
-                    </div>
-                    <figure class="work-detail__quote">
-                      <blockquote>
-                        <p>"I just want to know if my bus is delayed — this page feels like a blog post."</p>
-                      </blockquote>
-                      <figcaption class="work-detail__quote-caption">P3 (Mobile) — checking Route 542 delays</figcaption>
-                    </figure>
-                  </article>
-                </div>
-
-                <div class="work-detail__usability-findings-group">
-                  <h3 class="work-detail__kicker tj-fade" data-on-scroll="0" data-delay=".22" id="st-usability-findings-destinations-heading">Popular Destinations &amp; New Riders</h3>
-
-                  <article class="work-detail__usability-finding tj-fade" data-on-scroll="0" data-delay=".23">
-                    <div class="work-detail__prose">
-                      <p>Popular destinations were hard to find without search. Content skewed toward articles and stadiums rather than tourist landmarks participants expected — Pike Place Market, the Space Needle. Planning a trip from a destination page lacked context and pre-filled routing.</p>
-                      <p>One participant had success with a lifestyle-oriented page that framed destinations around how to get there. New riders helping a visiting friend were often overwhelmed; experienced riders wanted faster paths and personalization instead of re-reading introductory content.</p>
-                    </div>
-                    <figure class="work-detail__quote">
-                      <blockquote>
-                        <p>"If my friend is visiting, I'd search 'Space Needle' — I wouldn't think to look under stadiums."</p>
-                      </blockquote>
-                      <figcaption class="work-detail__quote-caption">P2 (Mobile) — finding popular destinations</figcaption>
-                    </figure>
-                  </article>
-                </div>
-
-                <div class="work-detail__usability-findings-group">
-                  <h3 class="work-detail__kicker tj-fade" data-on-scroll="0" data-delay=".24" id="st-usability-findings-fares-heading">How to Pay &amp; Know Before You Go</h3>
-
-                  <article class="work-detail__usability-finding tj-fade" data-on-scroll="0" data-delay=".25">
-                    <div class="work-detail__prose">
-                      <p>Payment information was generally findable across three tabs, though embedded videos ran long for quick lookup. Rules and riding etiquette required too many clicks; accordion dropdowns hid content participants expected to scan on one page. Station amenities were particularly hard to locate — several participants never found them without search or researcher prompting.</p>
-                    </div>
-                  </article>
-                </div>
-
-                <div class="work-detail__usability-findings-group">
-                  <h3 class="work-detail__kicker tj-fade" data-on-scroll="0" data-delay=".26" id="st-usability-findings-expansion-heading">System Expansion &amp; Projects</h3>
-
-                  <article class="work-detail__usability-finding work-detail__usability-finding--positive tj-fade" data-on-scroll="0" data-delay=".27">
-                    <div class="work-detail__prose">
-                      <p>System expansion was among the easiest areas to find. The expansion map received consistent praise for making corridor work legible at a glance.</p>
-                    </div>
-                    <figure class="work-detail__quote">
-                      <blockquote>
-                        <p>"The map is actually really helpful — I could see Everett and West Seattle right away."</p>
-                      </blockquote>
-                      <figcaption class="work-detail__quote-caption">P1 (Desktop) — system expansion / Everett–West Seattle projects</figcaption>
-                    </figure>
-                  </article>
-
-                  <article class="work-detail__usability-finding tj-fade" data-on-scroll="0" data-delay=".28">
-                    <div class="work-detail__prose">
-                      <p>Participants debated list vs. map views; map interactions on mobile had friction (zoom behavior, two-finger popups blocking content). Individual project pages led with cost and status while opening dates and timelines — what participants wanted first — appeared only after scrolling through dense prose.</p>
-                    </div>
-                  </article>
-                </div>
-
-                <div class="work-detail__usability-findings-group">
-                  <h3 class="work-detail__kicker tj-fade" data-on-scroll="0" data-delay=".29" id="st-usability-findings-performance-heading">Performance Data, Ridership &amp; Business Content</h3>
-
-                  <article class="work-detail__usability-finding tj-fade" data-on-scroll="0" data-delay=".3">
-                    <div class="work-detail__prose">
-                      <p>The System Performance Tracker felt hidden; participants relied on search to reach it. Data visualizations served analyst-style use cases more than typical riders, and the page title set expectations for principles or accountability metrics rather than operational performance data.</p>
-                      <p>Vendor and contracting information was eventually found under "Get to know us" → "Doing business with us," but labels conflated recruitment with vendor opportunities. Several participants confused hiring content with procurement paths.</p>
-                    </div>
-                    <figure class="work-detail__quote">
-                      <blockquote>
-                        <p>"I thought this would tell me if the system is running well — not show me charts for researchers."</p>
-                      </blockquote>
-                      <figcaption class="work-detail__quote-caption">P2 (Mobile) — system performance tracker / ridership</figcaption>
-                    </figure>
-                  </article>
-                </div>
-
-                <div class="work-detail__usability-findings-group">
-                  <h3 class="work-detail__kicker tj-fade" data-on-scroll="0" data-delay=".31" id="st-usability-findings-tools-heading">Comparison to Other Tools &amp; Overall Experience</h3>
-
-                  <article class="work-detail__usability-finding tj-fade" data-on-scroll="0" data-delay=".32">
-                    <div class="work-detail__prose">
-                      <p>Participants routinely compared soundtransit.org unfavorably to Google Maps, Apple Maps, OneBusAway, and Transit for real-time routing. The website felt static next to map apps that answer "when do I leave?" in one step.</p>
-                      <p>The sitewide feedback button drew attention but its scope was unclear — participants were unsure whether it was for trip issues, website bugs, or general comments. Mobile schedule columns were difficult to read at default sizes, compounding table-heavy tasks.</p>
-                    </div>
-                    <figure class="work-detail__quote">
-                      <blockquote>
-                        <p>"For actually riding, I'd use Transit or OneBusAway — the website feels like reference material, not a tool."</p>
-                      </blockquote>
-                      <figcaption class="work-detail__quote-caption">P4 (Mobile) — reflection / overall experience</figcaption>
-                    </figure>
-                  </article>
-                </div>
               </div>
             </div>
           </section>
-<section class="work-detail__section" aria-labelledby="sound-transit-stakeholder-heading">
+
+          <section class="work-detail__section" aria-labelledby="st-analysis-heading">
             <div class="work-detail__inner">
-              <h2 id="sound-transit-stakeholder-heading" class="work-detail__heading tj-fade" data-on-scroll="0">Website Redesign Stakeholder Interviews</h2>
-
-              <h3 class="work-detail__kicker tj-fade" data-on-scroll="0" data-delay=".06" id="st-community-engagement-heading">Community Engagement Team</h3>
-              <div class="work-detail__prose work-detail__interview-guide tj-fade" data-on-scroll="0" data-delay=".06">
-                <article class="interview-guide__block interview-guide__block--intro">
-                  <header class="interview-guide__block-header">
-                    <h3 class="work-detail__kicker" id="st-community-engagement-opening">Opening (same across interviews)</h3>
-                  </header>
-                  <div class="interview-guide__block-body">
-                    <p>Thank you so much for taking the time to participate. My name is [your name], and I'm a Master's student in Human-Centered Design &amp; Engineering at the University of Washington.</p>
-                    <p>We are a team of four graduate students working with Katie and Ian at Sound Transit to redesign the information architecture and navigation of soundtransit.org.</p>
-                    <p>As part of our research, we're hoping to hear your perspective — who your audiences are, what they are looking for, and where you see friction. Your input will directly inform the recommendations we develop for how the site should be reorganized.</p>
-                    <p>This session will run about 60 minutes. We'll focus on your role, the audiences you work with, and how the website supports — or doesn't support — that work. There are no right or wrong answers; we're here to learn from your experience.</p>
-                    <p>Before we go further — are you comfortable with us recording this session? The recording will only be used internally by our team for research purposes.</p>
-                    <p>👉 Start recording after consent</p>
-                    <p>Feel free to skip any question or flag if something is outside your area.</p>
-                  </div>
-                </article>
-                <article class="interview-guide__block">
-                  <header class="interview-guide__block-header">
-                    <h3 class="work-detail__kicker" id="st-community-engagement-pre-interview">Pre-Interview Questions</h3>
-                  </header>
-                  <div class="interview-guide__block-body">
-                    <p>To start, I'd like to ask you a few questions to understand your background. If you feel uncomfortable answering any question, please let me know and we will skip the question.</p>
-                    <ol class="interview-guide__list">
-                      <li class="interview-guide__item"><p class="interview-guide__question">Can you briefly describe your role and how it connects to the website?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">Who are the main audiences your team is trying to reach?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">What do you mean by ___?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">How often do you interact with the website (e.g., updating content, reviewing, or supporting users)?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">What content do you own on the website, if any?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">Who dictates that politics?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">How did the current site structure come to be — do you know the history behind how it's organized today?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">How does the website fit into how you engage your audience?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">On a scale of 1–5 (1 = not important at all, 5 = most important), how important is the website for communicating information to your audiences for your team? Why?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">How do their needs differ from riders?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">What are the major channels you use to communicate with your audience?</p></li>
-                    </ol>
-                  </div>
-                </article>
-                <article class="interview-guide__block">
-                  <header class="interview-guide__block-header">
-                    <h3 class="work-detail__kicker" id="st-community-engagement-interview-questions">Interview Questions</h3>
-                  </header>
-                  <div class="interview-guide__block-body">
-                    <ol class="interview-guide__list">
-                      <li class="interview-guide__item"><p class="interview-guide__question">Are there areas on the website where content is easy to find?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">Are there areas on the website where content is hard to find, even for internal teams?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">What information do people repeatedly reach out to your team and ask for/about?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">Are there audiences your team serves that you feel the current site doesn't support well?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">Are there internal terms or labels used on the site that tend to confuse the audience you work with?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">What information is most important for potential vendors seeking contracting opportunities?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">For community members following a specific expansion project, how do they currently stay updated?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">How well do you think the current site supports that?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">When GovDelivery newsletters (system expansion) go out, where do those links typically point people, and does the site support what those links promise?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">What information is most critical to communicate during projects, disruptions, or neighborhood impacts?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">Within system expansion, the progress report page gets significant traffic — in your view, does that content meet what users are actually coming for?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">Are there public involvement programs or initiatives that you wish people could engage with through the website but currently don't?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">Is there Community Engagement or Project content on the website that is more for internal purpose or compliance reasons and you don't expect the external partners or the general public to seek out?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">Walk me through the last time a rider, vendor, or community member contacted you because they couldn't find something on the website. What were they looking for?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">What information is most important during projects, disruptions, or neighborhood impacts? (this will help with prioritization)</p></li>
-                    </ol>
-                  </div>
-                </article>
-                <article class="interview-guide__block interview-guide__block--closing">
-                  <header class="interview-guide__block-header">
-                    <h3 class="work-detail__kicker" id="st-community-engagement-reflection">Reflection</h3>
-                  </header>
-                  <div class="interview-guide__block-body">
-                    <ol class="interview-guide__list">
-                      <li class="interview-guide__item"><p class="interview-guide__question">Is there anything else you would like to share that we have not asked about?</p></li>
-                    </ol>
-                  </div>
-                </article>
-              </div>
-
-              <h3 class="work-detail__kicker tj-fade" data-on-scroll="0" data-delay=".08" id="st-technical-sme-heading">Technical SME</h3>
-              <div class="work-detail__prose work-detail__interview-guide tj-fade" data-on-scroll="0" data-delay=".08">
-                <article class="interview-guide__block interview-guide__block--intro">
-                  <header class="interview-guide__block-header">
-                    <h3 class="work-detail__kicker" id="st-technical-sme-opening">Opening (same across interviews)</h3>
-                  </header>
-                  <div class="interview-guide__block-body">
-                    <p>Thank you so much for taking the time to participate. My name is [your name], and I'm a Master's student in Human-Centered Design &amp; Engineering at the University of Washington.</p>
-                    <p>We are a team of four graduate students working with Katie and Ian at Sound Transit to redesign the information architecture and navigation of soundtransit.org.</p>
-                    <p>As part of our research, we're hoping to hear your perspective — who your audiences are, what they are looking for, and where you see friction. Your input will directly inform the recommendations we develop for how the site should be reorganized.</p>
-                    <p>This session will run about 60 minutes. We'll focus on your role, the audiences you work with, and how the website supports — or doesn't support — that work. There are no right or wrong answers; we're here to learn from your experience.</p>
-                    <p>Before we go further — are you comfortable with us recording this session? The recording will only be used internally by our team for note-taking purposes.</p>
-                    <p>👉 Start recording after consent</p>
-                    <p>Feel free to skip any question or flag if something is outside your area.</p>
-                  </div>
-                </article>
-                <article class="interview-guide__block">
-                  <header class="interview-guide__block-header">
-                    <h3 class="work-detail__kicker" id="st-technical-sme-pre-interview">Pre-Interview Questions</h3>
-                  </header>
-                  <div class="interview-guide__block-body">
-                    <p>To start, I'd like to ask you a few questions to understand your background. If you feel uncomfortable answering any question, please let me know and we will skip the question.</p>
-                    <ol class="interview-guide__list">
-                      <li class="interview-guide__item"><p class="interview-guide__question">Can you briefly describe your role and how it connects to the website?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">What parts of the website do you maintain most?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">How did the current site structure come to be — do you know the history behind how it's organized today?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">If we were to make the website more responsive, what would your approach be? Any challenges?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">Who do you see as the primary audience(s) of the website?</p></li>
-                    </ol>
-                  </div>
-                </article>
-                <article class="interview-guide__block">
-                  <header class="interview-guide__block-header">
-                    <h3 class="work-detail__kicker" id="st-technical-sme-interview-questions">Interview Questions</h3>
-                  </header>
-                  <div class="interview-guide__block-body">
-                    <ol class="interview-guide__list">
-                      <li class="interview-guide__item"><p class="interview-guide__question">Can you walk me through how a typical update or change to the site happens — from when it's identified to when it goes live?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">How do you usually find out that something on the site needs to be updated or fixed?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">How do you or your team decide what changes to prioritize?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">What signals do you rely on (e.g., analytics, feedback, internal requests)?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">Broadly, what pain points does the web team face when it comes to maintaining or adding content under the existing IA?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">Are there issues you are aware of but have not been able to address? Why?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">Are there areas of the site that feel confusing, redundant, or hard to organize?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">Are there content decisions — where something should live on the site — that have been contested or unclear internally?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">What opportunities do you see for improving the current information architecture?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">Maps are currently nested under the "Get to know us" but receive heavy rider traffic — is that something your team is aware of, and is there a technical or structural reason for that placement?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">Are there pages or sections that are important to maintain even if traffic is low?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">Who internally would be most affected if the navigation structure changed?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">What challenges might come up if the navigation or structure were redesigned?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">As we think about the website design, are there considerations or constraints we should keep in mind as we develop recommendations?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">What parts of the site are easiest to maintain or update?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">What makes it easy?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">What parts are the most difficult to maintain or update?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">What makes it difficult?</p></li>
-                    </ol>
-                  </div>
-                </article>
-                <article class="interview-guide__block interview-guide__block--closing">
-                  <header class="interview-guide__block-header">
-                    <h3 class="work-detail__kicker" id="st-technical-sme-reflection">Reflection</h3>
-                  </header>
-                  <div class="interview-guide__block-body">
-                    <ol class="interview-guide__list">
-                      <li class="interview-guide__item"><p class="interview-guide__question">If you could change one thing about the website, what would it be?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">Is there anything else you would like to share that we have not asked about?</p></li>
-                    </ol>
-                  </div>
-                </article>
-              </div>
-
-              <h3 class="work-detail__kicker tj-fade" data-on-scroll="0" data-delay=".1" id="st-passenger-experience-heading">Passenger Experience</h3>
-              <div class="work-detail__prose work-detail__interview-guide tj-fade" data-on-scroll="0" data-delay=".1">
-                <article class="interview-guide__block interview-guide__block--intro">
-                  <header class="interview-guide__block-header">
-                    <h3 class="work-detail__kicker" id="st-passenger-experience-opening">Opening (same across interviews)</h3>
-                  </header>
-                  <div class="interview-guide__block-body">
-                    <p>Thank you so much for taking the time to participate. My name is [your name], and I'm a Master's student in Human-Centered Design &amp; Engineering at the University of Washington.</p>
-                    <p>We are a team of four graduate students working with Katie and Ian at Sound Transit to redesign the information architecture and navigation of soundtransit.org.</p>
-                    <p>As part of our research, we're hoping to hear your perspective — who your audiences are, what they are looking for, and where you see friction. Your input will directly inform the recommendations we develop for how the site should be reorganized.</p>
-                    <p>This session will run about 60 minutes. We'll focus on your role, the audiences you work with, and how the website supports — or doesn't support — that work. There are no right or wrong answers; we're here to learn from your experience.</p>
-                    <p>Before we go further — are you comfortable with us recording this session? The recording will only be used internally by our team for research purposes.</p>
-                    <p>👉 Start recording after consent</p>
-                    <p>Feel free to skip any question or flag if something is outside your area.</p>
-                  </div>
-                </article>
-                <article class="interview-guide__block">
-                  <header class="interview-guide__block-header">
-                    <h3 class="work-detail__kicker" id="st-passenger-experience-pre-interview">Pre-Interview Questions</h3>
-                  </header>
-                  <div class="interview-guide__block-body">
-                    <p>To start, I'd like to ask you a few questions to understand your background. If you feel uncomfortable answering any question, please let me know and we will skip the question.</p>
-                    <ol class="interview-guide__list">
-                      <li class="interview-guide__item"><p class="interview-guide__question">Can you briefly describe your role and how it connects to the website?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">Does your team primarily handle rider inquiries, or do you also handle field questions from community members or the broader public?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">What are your main channels of communication?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">On a scale of 1–5 (1 = not important at all, 5 = most important), how important is the website for your team's work?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">Could you briefly share why you chose that rating?</p></li>
-                    </ol>
-                  </div>
-                </article>
-                <article class="interview-guide__block">
-                  <header class="interview-guide__block-header">
-                    <h3 class="work-detail__kicker" id="st-passenger-experience-interview-questions">Interview Questions</h3>
-                  </header>
-                  <div class="interview-guide__block-body">
-                    <ol class="interview-guide__list">
-                      <li class="interview-guide__item"><p class="interview-guide__question">What are the most common questions or complaints you receive from riders?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">Which of those tend to be website-related (navigation, content)?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">Are there recurring questions that should be answerable on the website but keep coming through your team anyway?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">When riders contact your team, how often does the website come up as part of the problem (e.g. they couldn't find something, or the information they found was wrong or confusing)?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">Do you notice differences in the types of issues riders raise depending on how they contact you — phone, feedback button, or other channels?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">For information about major rider communications initiatives (planned service disruptions, service change, special events) is there anything that riders typically have trouble finding?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">What accessibility-related questions or complaints do you hear most often?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">Have you received feedback about the ease of navigation or structure of information for riders who are visually impaired?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">Do you notice differences in what first-time riders struggle with compared to regular commuters?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">We noticed a significant number of users crossing between the rider-facing and community-facing sections mid-session ("Ride With Us" v.s. "Get to Know Us" sections) — does that reflect something you hear from riders, or does it surprise you?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">Are there situations where you direct riders to specific pages on the website — and does the site reliably deliver when you do that?</p></li>
-                    </ol>
-                  </div>
-                </article>
-                <article class="interview-guide__block interview-guide__block--closing">
-                  <header class="interview-guide__block-header">
-                    <h3 class="work-detail__kicker" id="st-passenger-experience-reflection">Reflection</h3>
-                  </header>
-                  <div class="interview-guide__block-body">
-                    <ol class="interview-guide__list">
-                      <li class="interview-guide__item"><p class="interview-guide__question">If you could change one thing about the website (structure, navigation, content), what would it be?</p></li>
-                      <li class="interview-guide__item"><p class="interview-guide__question">Is there anything else you would like to share that we have not asked about?</p></li>
-                    </ol>
-                  </div>
-                </article>
-              </div>
-
-              <h3 class="work-detail__kicker tj-fade" data-on-scroll="0" data-delay=".12" id="st-stakeholder-findings-heading">Findings</h3>
-
-              <h3 class="work-detail__kicker tj-fade" data-on-scroll="0" data-delay=".12" id="st-findings-community-heading">Outreach &amp; Expansion Projects</h3>
-              <div class="work-detail__prose tj-fade" data-on-scroll="0" data-delay=".12">
-                <p>Participants described audiences spanning youth riders and teachers, property owners affected by construction, vendors seeking contracting opportunities, and community members trying to follow expansion projects. Some focus on safety engagement — crossing safety, school presentations, and evergreen safety content that makes up roughly 70% of their messaging — while others manage capital project outreach across corridors including Crosslake, the Central Corridor, and communities south of SeaTac Airport.</p>
-                <p>Navigation emerged as a consistent pain point. One participant described the site as "not the most intuitive" and noted that project pages require excessive clicking and scrolling to reach documents — for example, the <a href="https://www.soundtransit.org/system-expansion/west-seattle-link-extension/documents" target="_blank" rel="noopener noreferrer">West Seattle Link Extension documents page</a>. Property owners who received impact letters years ago often need deep links to specific environmental or planning materials rather than broad landing pages. Others echoed that documents become messy over time, there is no search function, and contact cards and page structures lack standardization. Participants suggested additional filters for environmental documents, technical reports, public engagement reports, and maps showing how route designs evolved over time.</p>
-                <p>Project pages serve as the primary hub for community engagement, combining digital fact sheets, milestone updates, board decisions, and links to online open houses hosted on third-party platforms. GovDelivery newsletters push subscribers to project updates and construction alerts, but past materials — such as Federal Way project content or archived online open houses — remain available only if users know the direct URL and are not surfaced on system expansion landing pages. One participant described community input as a funnel that narrows from broad alternatives discussion through planning into construction, and noted that the site sometimes presents phase transitions awkwardly — for example, the <a href="https://www.soundtransit.org/system-expansion/creating-vibrant-stations/connecting-to-stations" target="_blank" rel="noopener noreferrer">Connecting to Stations</a> page under Creating Vibrant Stations.</p>
-                <p>Content maintenance varies widely by page type. Evergreen program pages may go untouched for five or more years, while milestone-driven project pages get updated when board decisions or outreach events occur through a collaborative workflow with the web team. Safety program content is updated roughly once a year, though politically sensitive pages like at-grade crossing hazard mitigation can take a month to update depending on the current political climate. One participant noted that board members, as elected officials, influence which issues receive visibility — content relevance can shift with campaign cycles — and that on-the-go information needs should appear in both rider and community contexts, potentially on the homepage.</p>
-                <p>Repeated inbound requests center on contracting opportunities, technical documents within large environmental impact statements (EIS), and property development questions. Finding a specific detail — such as noise impacts to a particular property — within a gigantic EIS is difficult enough that staff often send page numbers and explainer language directly. Participants prioritized highlighting the latest milestone planning document on project pages, since capital project audiences most need current planning materials rather than outdated construction-era content. Safety messaging aimed at changing behavior requires more than simplified information.</p>
-              </div>
-
-              <h3 class="work-detail__kicker tj-fade" data-on-scroll="0" data-delay=".14" id="st-findings-technical-heading">Site Maintenance &amp; Information Architecture</h3>
-              <div class="work-detail__prose tj-fade" data-on-scroll="0" data-delay=".14">
-                <p>Participants who maintain the site day to day handle content updates, navigation changes, bug fixes, and new page creation. Alerts are updated most frequently, along with manually created project updates, construction alerts, news, blog posts, and board or subcommittee meeting pages. One participant serves as the point of contact for communication requests, while larger program updates flow through Word document collaboration, content sign-off, and staging before going live.</p>
-                <p>The current site structure grew organically: every new page requires choosing a parent page, which adds the page to the navigation tree stored in a main-menu → sub-page → table-of-contents hierarchy. Deciding where a new page belongs is straightforward, but the technical implementation of building pages is difficult. The homepage serves riders seeking trip planning and service alerts, with secondary information layered beneath.</p>
-                <p>The most significant IA constraint is a two-level-deep navigation limit — content beyond two levels is presented through table-of-contents-style layouts with no dedicated subpage navigation. Jobs, for example, has no direct nav entry. Every page should maintain indirect links back to the main menu. Maps appear in three locations including under "Get to Know Us," despite receiving heavy rider traffic — the brand section duplicates the same maps at <a href="https://www.soundtransit.org/get-to-know-us/our-brand/maps" target="_blank" rel="noopener noreferrer">Our Brand → Maps</a>. This placement is problematic, and light rail schedules are an area participants want to improve.</p>
-                <p>Low-traffic pages must still be maintained for regulatory compliance (civil rights, Title IX, and similar requirements). A navigation redesign would need to preserve breadcrumb links, URL paths, and SEO value so nothing breaks. Technically, anything is possible — the constraints are organizational rather than platform-level.</p>
-                <p>When asked what they would change, participants prioritized a more streamlined information architecture and bringing third-party online open house content in-house — platforms like <a href="https://ballardlink.participate.online/" target="_blank" rel="noopener noreferrer">Ballard Link's participate.online</a> cannot support the depth of engagement materials they want to host directly on soundtransit.org.</p>
-              </div>
-
-              <h3 class="work-detail__kicker tj-fade" data-on-scroll="0" data-delay=".16" id="st-findings-passenger-heading">Rider Support &amp; Service</h3>
-              <div class="work-detail__prose tj-fade" data-on-scroll="0" data-delay=".16">
-                <p>Participants who handle rider inquiries across phone, feedback, and other channels rely on the website as a key reference when directing riders to self-service information. They use a third-party alerting system (IBI Arcadus) with constraints on how alert information can be displayed on the site.</p>
-                <p>The clearest finding was schedule discoverability: when asked what they would change about the site, participants pointed to finding schedules as requiring too many clicks. This aligns with the broader pattern across stakeholder groups that rider-facing task flows — particularly schedules, maps, and fare information — are buried deeper than users expect.</p>
+              <h2 id="st-analysis-heading" class="work-detail__heading tj-fade" data-on-scroll="0">Data Analysis Process</h2>
+              <div class="work-detail__prose tj-fade" data-on-scroll="0" data-delay=".04">
+                <p>We analyzed card-sort groupings for shared category patterns, then reviewed usability recordings and notes task by task — where people hesitated, what they searched for, and why they abandoned a path. Stakeholder interviews were coded for operational constraints and redesign priorities.</p>
+                <p>Findings were synthesized into themes that connected rider behavior with how the site is actually maintained, so recommendations would be usable for the digital web team — not only persuasive in a research report.</p>
               </div>
             </div>
           </section>
-          <section class="work-detail__section work-detail__section--visual" aria-labelledby="sound-transit-research-presentation-video-heading">
-            <div class="work-detail__inner">
-              <h2 id="sound-transit-research-presentation-video-heading" class="work-detail__heading tj-fade" data-on-scroll="0">Website Redesign Research Presentation Video</h2>
 
-              <figure class="work-detail__figure">
-                <div class="work-detail__figure-frame work-detail__figure-frame--video">
-                  <video class="work-detail__figure-video--full" controls playsinline webkit-playsinline preload="metadata" poster="./assets/images/projects/sound_transit_capstone_poster.jpg" width="1280" height="720">
+          <section class="work-detail__section" aria-labelledby="st-recommendations-heading">
+            <div class="work-detail__inner">
+              <h2 id="st-recommendations-heading" class="work-detail__heading tj-fade" data-on-scroll="0">Design Recommendations</h2>
+              <div class="work-detail__prose tj-fade" data-on-scroll="0" data-delay=".04">
+                <p><strong>First was surfacing rider tasks.</strong> Restructure primary navigation so trip planning, schedules, alerts, fares, and maps are reachable in fewer clicks, with labels that match how people talk about riding — not internal or brand-section names.</p>
+                <p><strong>Second was fixing search and trip planning.</strong> Support landmark and destination search, clarify loading and error states, and make saved trips more useful than a PDF export for real departure moments.</p>
+                <p><strong>Third was clarifying schedules and alerts.</strong> Separate “when does it come?” from service announcements, reduce table density on mobile, and make alerts actionable and filterable by route.</p>
+                <p><strong>Fourth was aligning content with audiences.</strong> Keep expansion and compliance content findable, but stop burying high-traffic rider tools under sections like brand or “Get to know us.” Preserve SEO and breadcrumbs in any IA change so the site remains maintainable.</p>
+              </div>
+            </div>
+          </section>
+
+          <section class="work-detail__section" aria-labelledby="st-impact-heading">
+            <div class="work-detail__inner">
+              <h2 id="st-impact-heading" class="work-detail__heading tj-fade" data-on-scroll="0">Impact</h2>
+              <div class="work-detail__prose tj-fade" data-on-scroll="0" data-delay=".04">
+                <p>The study gave Sound Transit evidence for a site-wide information architecture redesign — how riders group content, where navigation fails in real tasks, and what internal teams need to keep the site workable.</p>
+                <p>We presented findings and recommendations to the digital web team in a research readout, including a presentation video summarizing the work.</p>
+              </div>
+              <figure class="work-detail__figure work-detail__figure--st-video tj-fade" data-on-scroll="0" data-delay=".08">
+                <div class="work-detail__figure-frame work-detail__figure-frame--video work-detail__figure-frame--editorial">
+                  <video
+                    class="work-detail__figure-video--full"
+                    controls
+                    playsinline
+                    webkit-playsinline
+                    preload="metadata"
+                    poster="./assets/images/projects/sound_transit_capstone_poster.jpg"
+                    width="1280"
+                    height="720"
+                    aria-label="Sound Transit website redesign research presentation">
                     <source src="./assets/videos/sound_transit_capstone_full.mp4" type="video/mp4">
                   </video>
                 </div>
@@ -1029,17 +338,28 @@
             </div>
           </section>
 
+          <section class="work-detail__section" aria-labelledby="st-thanks-heading">
+            <div class="work-detail__inner">
+              <h2 id="st-thanks-heading" class="work-detail__heading tj-fade" data-on-scroll="0">Thank You for Reading</h2>
+              <div class="work-detail__prose tj-fade" data-on-scroll="0" data-delay=".04">
+                <p>Thanks for spending time with this case study. If you have questions about this work, or if you have open UX research opportunities, please send them my way.</p>
+                <p>
+                  <a href="mailto:amylee041182@gmail.com">amylee041182@gmail.com</a>
+                  <span aria-hidden="true"> · </span>
+                  <a href="tel:+19257855578">+1 925 785 5578</a>
+                </p>
+              </div>
+            </div>
+          </section>
+
           <div class="work-detail__footer-actions tj-fade" data-on-scroll="0" data-delay=".12">
-            <a class="work-detail__cta" href="https://www.soundtransit.org/" target="_blank" rel="noopener noreferrer">
-              <span class="work-detail__cta-label">soundtransit.org</span>
-              <span class="work-detail__cta-arrow" aria-hidden="true">↗</span>
-            </a>
-            <a class="work-detail__cta work-detail__cta--ghost" href="home.html#work">
+            <a class="work-detail__cta" href="home.html#work">
               <span class="work-detail__cta-label">More work</span>
               <span class="work-detail__cta-arrow" aria-hidden="true">→</span>
             </a>
           </div>
         </article>
+
       </main>
     </div>
   </div>

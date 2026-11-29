@@ -14744,7 +14744,8 @@ body.page-inclusive-design-lab .work-detail__usability-finding > .work-detail__q
 
 body.page-nordstrom-rack-pickup .work-detail__quote-caption,
 body.page-inclusive-lab .work-detail__quote-caption,
-body.page-inclusive-design-lab .work-detail__quote-caption {
+body.page-inclusive-design-lab .work-detail__quote-caption,
+body.page-sound-transit .work-detail__quote-caption {
   margin: clamp(12px, 1.6vh, 16px) 0 0;
   padding-left: clamp(6px, 0.8vw, 10px);
   font-size: clamp(0.8125rem, 0.9vw, 0.875rem);
@@ -14779,11 +14780,34 @@ body.page-assisted-driving-vision .work-detail__quote blockquote {
   border-left: none;
 }
 
-/* Talk-bubble quotes — IDL + Nordstrom findings */
+/* Impact presentation video — landscape mural scale */
+body.page-sound-transit .work-detail__figure--st-video {
+  width: min(100%, 42rem);
+  max-width: min(100%, 42rem);
+  margin: clamp(20px, 3vh, 28px) 0 0;
+}
+
+body.page-sound-transit .work-detail__figure--st-video .work-detail__figure-frame {
+  max-height: none;
+  border-radius: 6px;
+  border: 1px solid rgba(232, 236, 220, 0.14);
+  background: #0a0f0c;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+}
+
+body.page-sound-transit .work-detail__figure--st-video video {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Talk-bubble quotes — IDL + Nordstrom + Sound Transit findings */
 body.page-nordstrom-rack .work-detail__quote,
 body.page-nordstrom-rack-pickup .work-detail__quote,
 body.page-inclusive-lab .work-detail__quote,
-body.page-inclusive-design-lab .work-detail__quote {
+body.page-inclusive-design-lab .work-detail__quote,
+body.page-sound-transit .work-detail__quote {
   border-left: none;
   background: transparent;
   padding: 0;
@@ -14793,7 +14817,8 @@ body.page-inclusive-design-lab .work-detail__quote {
 body.page-nordstrom-rack .work-detail__quote blockquote,
 body.page-nordstrom-rack-pickup .work-detail__quote blockquote,
 body.page-inclusive-lab .work-detail__quote blockquote,
-body.page-inclusive-design-lab .work-detail__quote blockquote {
+body.page-inclusive-design-lab .work-detail__quote blockquote,
+body.page-sound-transit .work-detail__quote blockquote {
   /* Solid fill so the tail joins the body without a stacked transparent seam */
   --quote-bubble: color-mix(in srgb, var(--site-accent) 14%, #161a16);
   position: relative;
@@ -14810,7 +14835,8 @@ body.page-inclusive-design-lab .work-detail__quote blockquote {
 body.page-nordstrom-rack .work-detail__quote blockquote p,
 body.page-nordstrom-rack-pickup .work-detail__quote blockquote p,
 body.page-inclusive-lab .work-detail__quote blockquote p,
-body.page-inclusive-design-lab .work-detail__quote blockquote p {
+body.page-inclusive-design-lab .work-detail__quote blockquote p,
+body.page-sound-transit .work-detail__quote blockquote p {
   margin: 0;
   line-height: 1.55;
 }
@@ -14818,7 +14844,8 @@ body.page-inclusive-design-lab .work-detail__quote blockquote p {
 body.page-nordstrom-rack .work-detail__quote blockquote::after,
 body.page-nordstrom-rack-pickup .work-detail__quote blockquote::after,
 body.page-inclusive-lab .work-detail__quote blockquote::after,
-body.page-inclusive-design-lab .work-detail__quote blockquote::after {
+body.page-inclusive-design-lab .work-detail__quote blockquote::after,
+body.page-sound-transit .work-detail__quote blockquote::after {
   content: "";
   position: absolute;
   left: 22px;
@@ -16064,10 +16091,12 @@ body.page-nordstrom-rack .work-detail__usability-finding .work-detail__prose > p
 body.page-nordstrom-rack-pickup .work-detail__usability-finding .work-detail__prose > p:first-child,
 body.page-inclusive-lab .work-detail__usability-finding .work-detail__prose > p:first-child,
 body.page-inclusive-design-lab .work-detail__usability-finding .work-detail__prose > p:first-child,
+body.page-sound-transit .work-detail__usability-finding .work-detail__prose > p:first-child,
 body.page-nordstrom-rack .work-detail__usability-finding .work-detail__prose > p:first-child strong,
 body.page-nordstrom-rack-pickup .work-detail__usability-finding .work-detail__prose > p:first-child strong,
 body.page-inclusive-lab .work-detail__usability-finding .work-detail__prose > p:first-child strong,
-body.page-inclusive-design-lab .work-detail__usability-finding .work-detail__prose > p:first-child strong {
+body.page-inclusive-design-lab .work-detail__usability-finding .work-detail__prose > p:first-child strong,
+body.page-sound-transit .work-detail__usability-finding .work-detail__prose > p:first-child strong {
   color: var(--site-accent);
 }
 
