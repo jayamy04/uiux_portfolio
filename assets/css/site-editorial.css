@@ -15709,8 +15709,8 @@ body.page-assisted-driving-vision.site-editorial .inner_top_gap {
   body.page-course-registration .work-detail,
   body.page-fashionxai-research .work-detail,
   body.page-assisted-driving-vision .work-detail {
-    width: min(100vw - 12px, 96rem);
-    max-width: min(100vw - 12px, 96rem);
+    width: min(100vw - 12px, 90rem);
+    max-width: min(100vw - 12px, 90rem);
     margin-top: clamp(20px, 4vh, 36px);
     padding: clamp(1.5rem, 5vw, 2rem) clamp(1.25rem, 4.5vw, 1.65rem) clamp(2.15rem, 6vh, 3rem);
     border-radius: 20px;
