@@ -15555,9 +15555,9 @@ body.page-assisted-driving-vision .work-detail {
   margin-left: auto;
   margin-right: auto;
   padding:
-    clamp(1.85rem, 4vw, 3rem)
-    clamp(1.35rem, 3.2vw, 2.75rem)
-    clamp(2.75rem, 6.5vh, 4.25rem);
+    clamp(2.25rem, 5vw, 3.75rem)
+    clamp(2rem, 4.5vw, 4rem)
+    clamp(3rem, 7vh, 5rem);
   border-radius: clamp(20px, 2.4vw, 32px);
   border: 1px solid rgba(232, 236, 220, 0.2);
   background: rgba(12, 16, 11, 0.4);
@@ -15648,7 +15648,7 @@ body.page-assisted-driving-vision.site-editorial .inner_top_gap {
     width: min(100vw - 12px, 96rem);
     max-width: min(100vw - 12px, 96rem);
     margin-top: clamp(20px, 4vh, 36px);
-    padding: clamp(1.2rem, 4.5vw, 1.55rem) clamp(0.95rem, 3.5vw, 1.25rem) clamp(1.85rem, 5vh, 2.6rem);
+    padding: clamp(1.5rem, 5vw, 2rem) clamp(1.25rem, 4.5vw, 1.65rem) clamp(2.15rem, 6vh, 3rem);
     border-radius: 20px;
   }
 
