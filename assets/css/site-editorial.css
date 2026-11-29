@@ -14259,18 +14259,33 @@ body.page-inclusive-design-lab .work-detail [data-work-detail-title] {
   text-transform: none;
 }
 
-/* Long academic title — open leading so lines don’t collide */
+/* Case study hero titles — open leading; IDL large, NR a step larger */
+body.page-nordstrom-rack .work-detail__title,
+body.page-nordstrom-rack-pickup .work-detail__title {
+  letter-spacing: -0.025em;
+  line-height: 1.08;
+}
+
+body.page-nordstrom-rack .work-detail__title-line,
+body.page-nordstrom-rack-pickup .work-detail__title-line,
+body.page-nordstrom-rack .work-detail [data-work-detail-title],
+body.page-nordstrom-rack-pickup .work-detail [data-work-detail-title] {
+  font-size: clamp(2.35rem, 6.8vw, 4.6rem);
+  line-height: inherit;
+  text-transform: none;
+}
+
 body.page-inclusive-lab .work-detail__title,
 body.page-inclusive-design-lab .work-detail__title {
   letter-spacing: -0.02em;
-  line-height: 1.14;
+  line-height: 1.12;
 }
 
 body.page-inclusive-lab .work-detail__title-line,
 body.page-inclusive-design-lab .work-detail__title-line,
 body.page-inclusive-lab .work-detail [data-work-detail-title],
 body.page-inclusive-design-lab .work-detail [data-work-detail-title] {
-  font-size: clamp(1.85rem, 5.2vw, 3.35rem);
+  font-size: clamp(2.1rem, 5.8vw, 4rem);
   line-height: inherit;
 }
 
@@ -15903,7 +15918,11 @@ body.page-inclusive-design-lab .work-detail__quote p {
 }
 
 
-/* Findings lead-ins — match section title green */
+/* Findings lead-ins — whole first line matcha green (incl. severity) */
+body.page-nordstrom-rack .work-detail__usability-finding .work-detail__prose > p:first-child,
+body.page-nordstrom-rack-pickup .work-detail__usability-finding .work-detail__prose > p:first-child,
+body.page-inclusive-lab .work-detail__usability-finding .work-detail__prose > p:first-child,
+body.page-inclusive-design-lab .work-detail__usability-finding .work-detail__prose > p:first-child,
 body.page-nordstrom-rack .work-detail__usability-finding .work-detail__prose > p:first-child strong,
 body.page-nordstrom-rack-pickup .work-detail__usability-finding .work-detail__prose > p:first-child strong,
 body.page-inclusive-lab .work-detail__usability-finding .work-detail__prose > p:first-child strong,
