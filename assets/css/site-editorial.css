@@ -15471,3 +15471,51 @@ body.page-web-design .web-design-page__back a:focus-visible {
   color: var(--site-accent);
 }
 
+
+/* —— Case study reading panels — frame prose for easier scanning —— */
+body.page-nordstrom-rack .work-detail__section > .work-detail__inner,
+body.page-nordstrom-rack-pickup .work-detail__section > .work-detail__inner,
+body.page-inclusive-lab .work-detail__section > .work-detail__inner,
+body.page-inclusive-design-lab .work-detail__section > .work-detail__inner,
+body.page-sound-transit .work-detail__section > .work-detail__inner,
+body.page-ai-healthcare .work-detail__section > .work-detail__inner,
+body.page-board-games-onboarding .work-detail__section > .work-detail__inner,
+body.page-course-registration .work-detail__section > .work-detail__inner,
+body.page-fashionxai-research .work-detail__section > .work-detail__inner,
+body.page-assisted-driving-vision .work-detail__section > .work-detail__inner {
+  box-sizing: border-box;
+  padding: clamp(1.35rem, 3.2vw, 2.15rem) clamp(1.25rem, 3.4vw, 2.35rem);
+  border: 1px solid rgba(232, 236, 220, 0.16);
+  background:
+    linear-gradient(180deg, rgba(197, 220, 173, 0.045), transparent 42%),
+    rgba(10, 14, 9, 0.72);
+}
+
+body.page-nordstrom-rack .work-detail__section > .work-detail__inner > .work-detail__heading:first-child,
+body.page-nordstrom-rack-pickup .work-detail__section > .work-detail__inner > .work-detail__heading:first-child,
+body.page-inclusive-lab .work-detail__section > .work-detail__inner > .work-detail__heading:first-child,
+body.page-inclusive-design-lab .work-detail__section > .work-detail__inner > .work-detail__heading:first-child,
+body.page-sound-transit .work-detail__section > .work-detail__inner > .work-detail__heading:first-child,
+body.page-ai-healthcare .work-detail__section > .work-detail__inner > .work-detail__heading:first-child,
+body.page-board-games-onboarding .work-detail__section > .work-detail__inner > .work-detail__heading:first-child,
+body.page-course-registration .work-detail__section > .work-detail__inner > .work-detail__heading:first-child,
+body.page-fashionxai-research .work-detail__section > .work-detail__inner > .work-detail__heading:first-child,
+body.page-assisted-driving-vision .work-detail__section > .work-detail__inner > .work-detail__heading:first-child {
+  margin-top: 0;
+}
+
+@media (max-width: 640px) {
+  body.page-nordstrom-rack .work-detail__section > .work-detail__inner,
+  body.page-nordstrom-rack-pickup .work-detail__section > .work-detail__inner,
+  body.page-inclusive-lab .work-detail__section > .work-detail__inner,
+  body.page-inclusive-design-lab .work-detail__section > .work-detail__inner,
+  body.page-sound-transit .work-detail__section > .work-detail__inner,
+  body.page-ai-healthcare .work-detail__section > .work-detail__inner,
+  body.page-board-games-onboarding .work-detail__section > .work-detail__inner,
+  body.page-course-registration .work-detail__section > .work-detail__inner,
+  body.page-fashionxai-research .work-detail__section > .work-detail__inner,
+  body.page-assisted-driving-vision .work-detail__section > .work-detail__inner {
+    padding: clamp(1.1rem, 4.5vw, 1.4rem) clamp(1rem, 4vw, 1.25rem);
+  }
+}
+
