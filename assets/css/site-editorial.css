@@ -14383,6 +14383,75 @@ body.page-inclusive-design-lab .work-detail__prose--fav p {
   }
 }
 
+/* Inclusive Design — balanced mural + story for Favorite Research Moment */
+body.page-inclusive-lab .work-detail__fav-split--idl,
+body.page-inclusive-design-lab .work-detail__fav-split--idl {
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  gap: clamp(28px, 3.5vw, 48px);
+  align-items: stretch;
+}
+
+body.page-inclusive-lab .work-detail__fav-split--idl .work-detail__figure--fav-clip,
+body.page-inclusive-design-lab .work-detail__fav-split--idl .work-detail__figure--fav-clip {
+  max-width: none;
+  width: 100%;
+  height: 100%;
+  justify-self: stretch;
+  display: flex;
+  flex-direction: column;
+}
+
+body.page-inclusive-lab .work-detail__fav-split--idl .work-detail__figure-frame--poster,
+body.page-inclusive-design-lab .work-detail__fav-split--idl .work-detail__figure-frame--poster {
+  flex: 1 1 auto;
+  height: 100%;
+  min-height: clamp(280px, 42vh, 460px);
+  border-radius: 4px;
+  box-shadow: none;
+  border: 1px solid rgba(232, 236, 220, 0.14);
+  background: #0a0f0c;
+}
+
+body.page-inclusive-lab .work-detail__fav-split--idl .work-detail__figure--fav-clip img,
+body.page-inclusive-design-lab .work-detail__fav-split--idl .work-detail__figure--fav-clip img {
+  width: 100%;
+  height: 100%;
+  min-height: clamp(280px, 42vh, 460px);
+  max-height: none;
+  object-fit: cover;
+  object-position: center 42%;
+  background: transparent;
+}
+
+body.page-inclusive-lab .work-detail__fav-split--idl .work-detail__prose--fav,
+body.page-inclusive-design-lab .work-detail__fav-split--idl .work-detail__prose--fav {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: clamp(16px, 2.2vh, 22px);
+  align-self: center;
+}
+
+@media (max-width: 820px) {
+  body.page-inclusive-lab .work-detail__fav-split--idl,
+  body.page-inclusive-design-lab .work-detail__fav-split--idl {
+    grid-template-columns: 1fr;
+    gap: clamp(22px, 3.5vh, 30px);
+  }
+
+  body.page-inclusive-lab .work-detail__fav-split--idl .work-detail__figure--fav-clip,
+  body.page-inclusive-design-lab .work-detail__fav-split--idl .work-detail__figure--fav-clip {
+    max-width: none;
+  }
+
+  body.page-inclusive-lab .work-detail__fav-split--idl .work-detail__figure-frame--poster,
+  body.page-inclusive-design-lab .work-detail__fav-split--idl .work-detail__figure-frame--poster,
+  body.page-inclusive-lab .work-detail__fav-split--idl .work-detail__figure--fav-clip img,
+  body.page-inclusive-design-lab .work-detail__fav-split--idl .work-detail__figure--fav-clip img {
+    min-height: clamp(220px, 48vw, 320px);
+  }
+}
+
 body.page-nordstrom-rack-pickup .work-detail__subtitle {
   margin: clamp(14px, 2.2vh, 20px) 0 0;
   font-size: clamp(1rem, 1.08vw, 1.0625rem);
