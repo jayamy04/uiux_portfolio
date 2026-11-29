@@ -14383,9 +14383,11 @@ body.page-inclusive-design-lab .work-detail__prose--fav p {
   }
 }
 
-/* Inclusive Design — Favorite Research Moment: full mural, then story */
+/* Favorite Research Moment — media first, then story (IDL + Nordstrom) */
 body.page-inclusive-lab .work-detail__fav-split--idl,
-body.page-inclusive-design-lab .work-detail__fav-split--idl {
+body.page-inclusive-design-lab .work-detail__fav-split--idl,
+body.page-nordstrom-rack-pickup .work-detail__fav-split--nr,
+body.page-nordstrom-rack .work-detail__fav-split--nr {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -14394,17 +14396,25 @@ body.page-inclusive-design-lab .work-detail__fav-split--idl {
 }
 
 body.page-inclusive-lab .work-detail__fav-split--idl .work-detail__figure--fav-clip,
-body.page-inclusive-design-lab .work-detail__fav-split--idl .work-detail__figure--fav-clip {
+body.page-inclusive-design-lab .work-detail__fav-split--idl .work-detail__figure--fav-clip,
+body.page-nordstrom-rack-pickup .work-detail__fav-split--nr .work-detail__figure--fav-clip,
+body.page-nordstrom-rack .work-detail__fav-split--nr .work-detail__figure--fav-clip {
   width: min(100%, 42rem);
   max-width: min(100%, 42rem);
   margin: 0;
+  justify-self: start;
 }
 
 body.page-inclusive-lab .work-detail__fav-split--idl .work-detail__figure-frame--poster,
-body.page-inclusive-design-lab .work-detail__fav-split--idl .work-detail__figure-frame--poster {
+body.page-inclusive-design-lab .work-detail__fav-split--idl .work-detail__figure-frame--poster,
+body.page-nordstrom-rack-pickup .work-detail__fav-split--nr .work-detail__figure-frame--video,
+body.page-nordstrom-rack-pickup .work-detail__fav-split--nr .work-detail__figure-frame--editorial,
+body.page-nordstrom-rack .work-detail__fav-split--nr .work-detail__figure-frame--video,
+body.page-nordstrom-rack .work-detail__fav-split--nr .work-detail__figure-frame--editorial {
   aspect-ratio: auto;
   height: auto;
   min-height: 0;
+  max-height: none;
   border-radius: 6px;
   box-shadow: 0 14px 32px rgba(0, 0, 0, 0.2);
   border: 1px solid rgba(232, 236, 220, 0.14);
@@ -14413,7 +14423,9 @@ body.page-inclusive-design-lab .work-detail__fav-split--idl .work-detail__figure
 }
 
 body.page-inclusive-lab .work-detail__fav-split--idl .work-detail__figure--fav-clip img,
-body.page-inclusive-design-lab .work-detail__fav-split--idl .work-detail__figure--fav-clip img {
+body.page-inclusive-design-lab .work-detail__fav-split--idl .work-detail__figure--fav-clip img,
+body.page-nordstrom-rack-pickup .work-detail__fav-split--nr .work-detail__figure--fav-clip video,
+body.page-nordstrom-rack .work-detail__fav-split--nr .work-detail__figure--fav-clip video {
   display: block;
   width: 100%;
   height: auto;
@@ -14426,7 +14438,9 @@ body.page-inclusive-design-lab .work-detail__fav-split--idl .work-detail__figure
 }
 
 body.page-inclusive-lab .work-detail__fav-split--idl .work-detail__prose--fav,
-body.page-inclusive-design-lab .work-detail__fav-split--idl .work-detail__prose--fav {
+body.page-inclusive-design-lab .work-detail__fav-split--idl .work-detail__prose--fav,
+body.page-nordstrom-rack-pickup .work-detail__fav-split--nr .work-detail__prose--fav,
+body.page-nordstrom-rack .work-detail__fav-split--nr .work-detail__prose--fav {
   display: flex;
   flex-direction: column;
   gap: clamp(14px, 2vh, 20px);
