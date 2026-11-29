@@ -15539,7 +15539,7 @@ body.page-web-design .web-design-page__back a:focus-visible {
 }
 
 
-/* —— One floating reading glass for the whole case study —— */
+/* —— One floating reading card for the whole case study —— */
 body.page-nordstrom-rack .work-detail,
 body.page-nordstrom-rack-pickup .work-detail,
 body.page-inclusive-lab .work-detail,
@@ -15551,22 +15551,23 @@ body.page-course-registration .work-detail,
 body.page-fashionxai-research .work-detail,
 body.page-assisted-driving-vision .work-detail {
   box-sizing: border-box;
-  width: min(94vw, 68rem);
-  max-width: min(94vw, 68rem);
+  width: min(96vw, 82rem);
+  max-width: min(96vw, 82rem);
+  margin-top: clamp(28px, 5vh, 56px);
   margin-left: auto;
   margin-right: auto;
   padding:
-    clamp(1.5rem, 3.5vw, 2.5rem)
-    clamp(1.25rem, 3.4vw, 2.5rem)
-    clamp(2.25rem, 5.5vh, 3.75rem);
-  border-radius: clamp(18px, 2.2vw, 28px);
-  border: 1px solid rgba(232, 236, 220, 0.18);
-  background: rgba(12, 16, 11, 0.34);
-  backdrop-filter: blur(18px) saturate(1.12);
-  -webkit-backdrop-filter: blur(18px) saturate(1.12);
+    clamp(1.75rem, 3.8vw, 2.75rem)
+    clamp(1.5rem, 3.8vw, 3.25rem)
+    clamp(2.5rem, 6vh, 4rem);
+  border-radius: clamp(20px, 2.4vw, 32px);
+  border: 1px solid rgba(232, 236, 220, 0.2);
+  background: rgba(12, 16, 11, 0.4);
+  backdrop-filter: blur(20px) saturate(1.14);
+  -webkit-backdrop-filter: blur(20px) saturate(1.14);
   box-shadow:
-    0 1px 0 rgba(255, 255, 255, 0.06) inset,
-    0 28px 70px rgba(0, 0, 0, 0.28);
+    0 1px 0 rgba(255, 255, 255, 0.07) inset,
+    0 32px 80px rgba(0, 0, 0, 0.32);
 }
 
 body.page-nordstrom-rack .work-detail__hero-inner,
@@ -15606,6 +15607,35 @@ body.page-assisted-driving-vision .work-detail__hero {
   padding-top: 0;
 }
 
+/* Drop the card further below the sticky nav */
+body.page-nordstrom-rack.site-editorial .inner_top_gap,
+body.page-nordstrom-rack-pickup.site-editorial .inner_top_gap,
+body.page-inclusive-lab.site-editorial .inner_top_gap,
+body.page-inclusive-design-lab.site-editorial .inner_top_gap,
+body.page-sound-transit.site-editorial .inner_top_gap,
+body.page-ai-healthcare.site-editorial .inner_top_gap,
+body.page-board-games-onboarding.site-editorial .inner_top_gap,
+body.page-course-registration.site-editorial .inner_top_gap,
+body.page-fashionxai-research.site-editorial .inner_top_gap,
+body.page-assisted-driving-vision.site-editorial .inner_top_gap {
+  padding-top: clamp(96px, 14vh, 132px);
+}
+
+@media only screen and (min-width: 992px) {
+  body.page-nordstrom-rack.site-editorial .inner_top_gap,
+  body.page-nordstrom-rack-pickup.site-editorial .inner_top_gap,
+  body.page-inclusive-lab.site-editorial .inner_top_gap,
+  body.page-inclusive-design-lab.site-editorial .inner_top_gap,
+  body.page-sound-transit.site-editorial .inner_top_gap,
+  body.page-ai-healthcare.site-editorial .inner_top_gap,
+  body.page-board-games-onboarding.site-editorial .inner_top_gap,
+  body.page-course-registration.site-editorial .inner_top_gap,
+  body.page-fashionxai-research.site-editorial .inner_top_gap,
+  body.page-assisted-driving-vision.site-editorial .inner_top_gap {
+    padding-top: clamp(108px, 13vh, 148px);
+  }
+}
+
 @media (max-width: 640px) {
   body.page-nordstrom-rack .work-detail,
   body.page-nordstrom-rack-pickup .work-detail,
@@ -15617,10 +15647,24 @@ body.page-assisted-driving-vision .work-detail__hero {
   body.page-course-registration .work-detail,
   body.page-fashionxai-research .work-detail,
   body.page-assisted-driving-vision .work-detail {
-    width: min(100vw - 20px, 68rem);
-    max-width: min(100vw - 20px, 68rem);
-    padding: clamp(1.15rem, 4.5vw, 1.5rem) clamp(1rem, 4vw, 1.25rem) clamp(1.75rem, 5vh, 2.5rem);
-    border-radius: 18px;
+    width: min(100vw - 16px, 82rem);
+    max-width: min(100vw - 16px, 82rem);
+    margin-top: clamp(16px, 3vh, 28px);
+    padding: clamp(1.2rem, 4.5vw, 1.55rem) clamp(1.05rem, 4vw, 1.35rem) clamp(1.85rem, 5vh, 2.6rem);
+    border-radius: 20px;
+  }
+
+  body.page-nordstrom-rack.site-editorial .inner_top_gap,
+  body.page-nordstrom-rack-pickup.site-editorial .inner_top_gap,
+  body.page-inclusive-lab.site-editorial .inner_top_gap,
+  body.page-inclusive-design-lab.site-editorial .inner_top_gap,
+  body.page-sound-transit.site-editorial .inner_top_gap,
+  body.page-ai-healthcare.site-editorial .inner_top_gap,
+  body.page-board-games-onboarding.site-editorial .inner_top_gap,
+  body.page-course-registration.site-editorial .inner_top_gap,
+  body.page-fashionxai-research.site-editorial .inner_top_gap,
+  body.page-assisted-driving-vision.site-editorial .inner_top_gap {
+    padding-top: clamp(88px, 12vh, 112px);
   }
 }
 
