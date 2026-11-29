@@ -15486,9 +15486,8 @@ body.page-assisted-driving-vision .work-detail__section > .work-detail__inner {
   box-sizing: border-box;
   padding: clamp(1.35rem, 3.2vw, 2.15rem) clamp(1.25rem, 3.4vw, 2.35rem);
   border: 1px solid rgba(232, 236, 220, 0.16);
-  background:
-    linear-gradient(180deg, rgba(197, 220, 173, 0.045), transparent 42%),
-    rgba(10, 14, 9, 0.72);
+  background-color: rgba(10, 14, 9, 0.78);
+  background-image: linear-gradient(180deg, rgba(197, 220, 173, 0.05), transparent 42%);
 }
 
 body.page-nordstrom-rack .work-detail__section > .work-detail__inner > .work-detail__heading:first-child,
