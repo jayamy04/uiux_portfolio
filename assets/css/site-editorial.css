@@ -14398,7 +14398,7 @@ body.page-inclusive-design-lab .work-detail__prose--fav p {
   }
 }
 
-/* Favorite Research Moment — media first, then story (IDL + Nordstrom) */
+/* Favorite Research Moment — story first, then media (IDL + Nordstrom) */
 body.page-inclusive-lab .work-detail__fav-split--idl,
 body.page-inclusive-design-lab .work-detail__fav-split--idl,
 body.page-nordstrom-rack-pickup .work-detail__fav-split--nr,
@@ -15760,7 +15760,7 @@ body.page-assisted-driving-vision.site-editorial .inner_top_gap {
 }
 
 
-/* Inclusive Design — Methods focus-group: full photo, then story */
+/* Inclusive Design — Methods focus-group: story, then photo */
 body.page-inclusive-lab .work-detail__method-focus,
 body.page-inclusive-design-lab .work-detail__method-focus {
   display: flex;
@@ -15842,18 +15842,20 @@ body.page-inclusive-design-lab .work-detail__usability-finding--tactile {
 }
 
 
-/* Inclusive Design — Impact paper figure */
+/* Inclusive Design — Impact paper: story, then figure */
 body.page-inclusive-lab .work-detail__impact-paper,
 body.page-inclusive-design-lab .work-detail__impact-paper {
-  display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
-  gap: clamp(24px, 3.4vw, 40px);
-  align-items: center;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: clamp(20px, 3vh, 28px);
   margin-top: clamp(28px, 4vh, 40px);
 }
 
 body.page-inclusive-lab .work-detail__impact-paper-media,
 body.page-inclusive-design-lab .work-detail__impact-paper-media {
+  width: min(100%, 42rem);
+  max-width: min(100%, 42rem);
   margin: 0;
   border-radius: 6px;
   overflow: hidden;
@@ -15875,16 +15877,9 @@ body.page-inclusive-design-lab .work-detail__impact-paper-media img {
 
 body.page-inclusive-lab .work-detail__prose--impact-paper,
 body.page-inclusive-design-lab .work-detail__prose--impact-paper {
+  width: 100%;
   margin-top: 0;
   gap: clamp(14px, 2vh, 18px);
-}
-
-@media (max-width: 820px) {
-  body.page-inclusive-lab .work-detail__impact-paper,
-  body.page-inclusive-design-lab .work-detail__impact-paper {
-    grid-template-columns: 1fr;
-    gap: clamp(18px, 3vh, 26px);
-  }
 }
 
 
