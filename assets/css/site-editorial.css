@@ -11859,6 +11859,7 @@ body.page-inclusive-design-lab .work-detail__figure-frame--poster {
 
 body.page-inclusive-lab .work-detail__figure-frame--poster img,
 body.page-inclusive-design-lab .work-detail__figure-frame--poster img {
+  display: block;
   width: 100%;
   height: auto;
   max-height: none;
@@ -11873,18 +11874,46 @@ body.page-inclusive-design-lab .work-detail__section--poster .work-detail__figur
   height: auto;
 }
 
+/* Poster Presentation — proportional media, mural-matched scale */
+body.page-inclusive-lab .work-detail__section--poster .work-detail__figure,
+body.page-inclusive-design-lab .work-detail__section--poster .work-detail__figure {
+  width: min(100%, 26rem);
+  max-width: min(100%, 26rem);
+  margin: clamp(20px, 3vh, 28px) 0 0;
+}
+
+body.page-inclusive-lab .work-detail__section--poster .work-detail__figure-frame--poster,
+body.page-inclusive-design-lab .work-detail__section--poster .work-detail__figure-frame--poster {
+  border-radius: 6px;
+  border: 1px solid rgba(232, 236, 220, 0.14);
+  background: #0a0f0c;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.2);
+}
+
 body.page-inclusive-lab .work-detail__section--poster .work-detail__split,
 body.page-inclusive-design-lab .work-detail__section--poster .work-detail__split {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: clamp(16px, 3vw, 28px);
+  gap: clamp(14px, 2vw, 20px);
+  width: min(100%, 42rem);
+  max-width: min(100%, 42rem);
   margin-top: clamp(20px, 3vh, 28px);
+  align-items: start;
+}
+
+body.page-inclusive-lab .work-detail__section--poster .work-detail__split .work-detail__figure,
+body.page-inclusive-design-lab .work-detail__section--poster .work-detail__split .work-detail__figure {
+  width: 100%;
+  max-width: none;
+  margin: 0;
 }
 
 @media only screen and (max-width: 767px) {
   body.page-inclusive-lab .work-detail__section--poster .work-detail__split,
   body.page-inclusive-design-lab .work-detail__section--poster .work-detail__split {
     grid-template-columns: minmax(0, 1fr);
+    width: min(100%, 26rem);
+    max-width: min(100%, 26rem);
   }
 }
 
