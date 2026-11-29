@@ -14440,11 +14440,18 @@ body.page-nordstrom-rack .work-detail__fav-split--nr {
 }
 
 body.page-inclusive-lab .work-detail__fav-split--idl .work-detail__figure--fav-clip,
-body.page-inclusive-design-lab .work-detail__fav-split--idl .work-detail__figure--fav-clip,
-body.page-nordstrom-rack-pickup .work-detail__fav-split--nr .work-detail__figure--fav-clip,
-body.page-nordstrom-rack .work-detail__fav-split--nr .work-detail__figure--fav-clip {
+body.page-inclusive-design-lab .work-detail__fav-split--idl .work-detail__figure--fav-clip {
   width: min(100%, 42rem);
   max-width: min(100%, 42rem);
+  margin: 0;
+  justify-self: start;
+}
+
+/* Nordstrom fav video is portrait (720×1280) — match IDL portrait evidence scale */
+body.page-nordstrom-rack-pickup .work-detail__fav-split--nr .work-detail__figure--fav-clip,
+body.page-nordstrom-rack .work-detail__fav-split--nr .work-detail__figure--fav-clip {
+  width: min(100%, 26rem);
+  max-width: min(100%, 26rem);
   margin: 0;
   justify-self: start;
 }
@@ -15886,11 +15893,13 @@ body.page-inclusive-design-lab .work-detail__prose--method-focus {
 }
 
 
-/* Inclusive Design — finding evidence visuals (full image, mural-matched size) */
+/* Finding evidence visuals — mural-matched landscape scale (IDL + Nordstrom) */
 body.page-inclusive-lab .work-detail__accuracy-visual,
 body.page-inclusive-design-lab .work-detail__accuracy-visual,
 body.page-inclusive-lab .work-detail__finding-visual,
-body.page-inclusive-design-lab .work-detail__finding-visual {
+body.page-inclusive-design-lab .work-detail__finding-visual,
+body.page-nordstrom-rack-pickup .work-detail__finding-visual,
+body.page-nordstrom-rack .work-detail__finding-visual {
   width: min(100%, 42rem);
   max-width: min(100%, 42rem);
   margin: clamp(4px, 1vh, 10px) 0 0;
@@ -15904,7 +15913,9 @@ body.page-inclusive-design-lab .work-detail__finding-visual {
 body.page-inclusive-lab .work-detail__accuracy-visual img,
 body.page-inclusive-design-lab .work-detail__accuracy-visual img,
 body.page-inclusive-lab .work-detail__finding-visual img,
-body.page-inclusive-design-lab .work-detail__finding-visual img {
+body.page-inclusive-design-lab .work-detail__finding-visual img,
+body.page-nordstrom-rack-pickup .work-detail__finding-visual img,
+body.page-nordstrom-rack .work-detail__finding-visual img {
   display: block;
   width: 100%;
   height: auto;
@@ -15917,7 +15928,11 @@ body.page-inclusive-design-lab .work-detail__finding-visual img {
 body.page-inclusive-lab .work-detail__usability-finding--ai-accuracy,
 body.page-inclusive-design-lab .work-detail__usability-finding--ai-accuracy,
 body.page-inclusive-lab .work-detail__usability-finding--tactile,
-body.page-inclusive-design-lab .work-detail__usability-finding--tactile {
+body.page-inclusive-design-lab .work-detail__usability-finding--tactile,
+body.page-nordstrom-rack-pickup .work-detail__usability-finding--nr-visual,
+body.page-nordstrom-rack .work-detail__usability-finding--nr-visual {
+  display: flex;
+  flex-direction: column;
   gap: clamp(20px, 3vh, 28px);
 }
 
