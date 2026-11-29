@@ -413,59 +413,78 @@
             <div class="work-detail__inner">
               <h2 id="nordstrom-appendix-heading" class="work-detail__heading tj-fade" data-on-scroll="0">Appendix</h2>
               <div class="work-detail__prose tj-fade" data-on-scroll="0" data-delay=".02">
-                <p>Study materials from the Nordstrom Rack same-day pickup usability tests — research questions, recruitment, session format, task scenarios, severity scale, questionnaire results, and notes for future research.</p>
+                <p>Usability study kit used in the remote sessions — introduction, pre-interview questions, scenarios and tasks, and post-test questionnaire.</p>
               </div>
 
-              <h3 class="work-detail__kicker tj-fade" data-on-scroll="0" data-delay=".04" id="nordstrom-rq-heading">Research Questions</h3>
-              <div class="work-detail__prose tj-fade" data-on-scroll="0" data-delay=".04">
-                <ol>
-                  <li>How easily and successfully can users navigate the Nordstrom Rack desktop website to find and purchase same or next-day pickup items?
-                    <ul>
-                      <li>Do users understand the difference between same-day pickup items and other fulfillment options (e.g., shipping)?</li>
+              <div class="work-detail__prose work-detail__interview-guide tj-fade" data-on-scroll="0" data-delay=".04">
+
+                <article class="interview-guide__block interview-guide__block--intro">
+                  <header class="interview-guide__block-header">
+                    <h3 class="work-detail__kicker" id="nordstrom-intro-heading">Introduction</h3>
+                  </header>
+                  <div class="interview-guide__block-body">
+                    <p>Hello, and thank you for participating in our usability study. My name is [Moderator’s Name], and this is [Notetaker’s Name]. I will be guiding you through today’s session and [Notetaker’s Name] will observe the session and take notes.</p>
+                    <p>Before we begin, I’d like you to read over and submit an electronic consent form. I’ll send you the consent form now over chat. Please take your time reading over it and let me know if you have any questions. Once you’ve submitted the form, let me know!</p>
+                    <p>The goal of today’s session is for us to learn about your experience shopping online on the Nordstrom Rack website. We’ll get started with a few questions and then I’ll have you explore some different parts of the website. While you’re doing this, I’ll just be an observer, and then ask you some questions about your experience.</p>
+                    <p>Some things to keep in mind:</p>
+                    <ul class="work-detail__interview-guidelines" aria-label="Session guidelines">
+                      <li><strong>Facilitator is neutral.</strong> We have not participated in the development of what you will see today, so please provide as many comments, positive or negative, as you can. We appreciate your honest feedback!</li>
+                      <li><strong>This is not an examination.</strong> You are not being tested — we are here to examine the ideas and tools that the designers and engineers have created. You can do nothing wrong during this study.</li>
+                      <li><strong>Think aloud.</strong> Please think aloud so I can follow your thoughts. Everything you are thinking is important, and I’m interested in any comments, both positive and negative. Don’t worry — I’ll keep reminding you, since it usually doesn’t come naturally to most people.</li>
                     </ul>
-                  </li>
-                  <li>How easily and successfully can users purchase same or next-day pickup items available at different store locations?</li>
-                  <li>What key pain points are preventing users from successfully completing their purchase without confusion?</li>
-                  <li>How clear and understandable is the information around item availability and pickup locations on the website?</li>
-                </ol>
+                    <div class="interview-guide__prompt">
+                      <p class="interview-guide__question">Do you have any questions?</p>
+                    </div>
+                    <div class="interview-guide__prompt">
+                      <p class="interview-guide__question">During our time together, I would like to record the events so that I can review them later. Is this ok with you?</p>
+                    </div>
+                    <p>[START RECORDING]</p>
+                    <div class="interview-guide__prompt">
+                      <p class="interview-guide__question">Do you have any questions before we get started?</p>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="interview-guide__block">
+                  <header class="interview-guide__block-header">
+                    <h3 class="work-detail__kicker" id="nordstrom-pre-interview-heading">Pre-Interview Questions</h3>
+                  </header>
+                  <div class="interview-guide__block-body">
+                    <p>To start, I’d like to ask a few questions about your shopping habits.</p>
+                    <ul class="work-detail__interview-guidelines" aria-label="Pre-interview questions">
+                      <li>Can you describe your typical online shopping habits?</li>
+                      <li>How often do you shop online for clothing, makeup, or home goods?</li>
+                      <li>Have you ever shopped on the Nordstrom Rack website before?
+                        <ul>
+                          <li>If so, how frequently? What did you shop for?</li>
+                        </ul>
+                      </li>
+                      <li>Have you ever used pickup options (e.g., buy online, pick up in-store) when shopping online?
+                        <ul>
+                          <li>If so, what was your experience like?</li>
+                        </ul>
+                      </li>
+                      <li>What device(s) do you normally use when shopping online?</li>
+                    </ul>
+                  </div>
+                </article>
+
+                <article class="interview-guide__block interview-guide__block--section">
+                  <header class="interview-guide__block-header">
+                    <h3 class="work-detail__kicker" id="nordstrom-scenarios-heading">Scenarios &amp; Tasks</h3>
+                  </header>
+                  <div class="interview-guide__block-body">
+                    <p>Participants completed three scenarios on <a href="https://www.nordstromrack.com/" target="_blank" rel="noopener noreferrer">nordstromrack.com</a>. After each scenario, we asked a short set of post-task questions.</p>
+                  </div>
+                </article>
+
               </div>
 
-              <h3 class="work-detail__kicker tj-fade" data-on-scroll="0" data-delay=".06" id="nordstrom-recruitment-appendix-heading">Recruitment + Participants</h3>
-              <div class="work-detail__prose tj-fade" data-on-scroll="0" data-delay=".06">
-                <p>We shared a screener online through social networks like Slack and received 31 responses. We recruited and interviewed 8 participants who met the following criteria:</p>
-                <ul>
-                  <li>Live within driving distance of a Nordstrom Rack store that offers “available today” pickup options</li>
-                  <li>Shop online for clothing, makeup, or home goods at least three times per year</li>
-                  <li>Do not work in retail or as UX researchers (to avoid potential biases)</li>
-                  <li>Over the age of 18</li>
-                </ul>
-                <p>Final sample: 7 female, 1 male. We sought participants from a broad demographic range, with the assumption that the sample would skew toward female participants.</p>
-              </div>
-
-              <h3 class="work-detail__kicker tj-fade" data-on-scroll="0" data-delay=".08" id="nordstrom-format-appendix-heading">Study Format</h3>
-              <div class="work-detail__prose tj-fade" data-on-scroll="0" data-delay=".08">
-                <p><strong>Format.</strong> Moderated usability test using Think Aloud Protocol via Zoom with recording and screen sharing. One moderator and one notetaker per session.</p>
-                <p><strong>Pre-test interview.</strong> To verify screener data and better understand participants’ online shopping habits.</p>
-                <p><strong>Scenarios.</strong> Three task-based scenarios covering same-day pickup, multi-store pickup, and finding hold-policy information (full task tables below).</p>
-                <p><strong>Post-test questionnaire.</strong> To understand participants’ overall experience navigating the website to find and purchase items available for same-day in-store pickup.</p>
-              </div>
-
-              <h3 class="work-detail__kicker tj-fade" data-on-scroll="0" data-delay=".1" id="nordstrom-severity-appendix-heading">Severity Ratings</h3>
-              <div class="work-detail__prose tj-fade" data-on-scroll="0" data-delay=".1">
-                <p>We used the Nordstrom UX team’s severity framework to prioritize findings:</p>
-                <ul>
-                  <li><strong>High</strong> — prevents completion of a task</li>
-                  <li><strong>Medium</strong> — causes significant delay, frustration, or added task time</li>
-                  <li><strong>Low</strong> — has a minor effect on usability or user experience</li>
-                </ul>
-              </div>
-
-              <h3 class="work-detail__kicker tj-fade" data-on-scroll="0" data-delay=".12" id="nordstrom-scenarios-appendix-heading">Task Scenarios</h3>
-
-              <article class="work-detail__scenario-block tj-fade" data-on-scroll="0" data-delay=".12">
+              <article class="work-detail__scenario-block tj-fade" data-on-scroll="0" data-delay=".06">
                 <div class="work-detail__scenario-intro work-detail__prose">
                   <h3 class="work-detail__kicker" id="nordstrom-scenario-1-heading">Scenario 1</h3>
-                  <p>You're having dinner with an old friend tomorrow and realize you need a new bag. Try to find a bag at a nearby Nordstrom Rack store on the website, purchase it, and pick it up by tomorrow.</p>
+                  <p>I’d like you to imagine you are having dinner with an old friend tomorrow and realize you need a new bag. Since shipping would take too long, you decide to pick one up in-store instead. Now, you want to check the Nordstrom Rack website to find a bag that’s available for pickup at a nearby store, purchase it, and pick it up by tomorrow.</p>
+                  <p>I’ll be asking you to do a few things to help explore how you’d go about this. Feel free to take your time and let me know if you have any questions along the way. Also, try to share your thoughts out loud while you’re exploring the website so I can understand your experience better.</p>
                 </div>
                 <div class="work-detail__table-wrap">
                 <table class="work-detail__table">
@@ -505,12 +524,22 @@
                   </tbody>
                 </table>
               </div>
+                <div class="work-detail__prose">
+                  <p><strong>Post-task questions</strong></p>
+                  <ul>
+                    <li>Overall, how easy or difficult was it to complete this process?</li>
+                    <li>Was there anything particularly frustrating or confusing?</li>
+                    <li>Was there anything you found particularly easy or enjoyable?</li>
+                    <li>If you could change one thing about the process, what would it be?</li>
+                    <li>Is there anything else you'd like to share about your experience?</li>
+                  </ul>
+                </div>
               </article>
 
               <article class="work-detail__scenario-block tj-fade" data-on-scroll="0" data-delay=".08">
                 <div class="work-detail__scenario-intro work-detail__prose">
                   <h3 class="work-detail__kicker" id="nordstrom-scenario-2-heading">Scenario 2</h3>
-                  <p>You decide to get a new pair of shoes to go with the shirt. While browsing, you can't find the perfect pair at the store near your house. You decide to try your luck in another store. Try to find a pair of shoes at another store and make a purchase online.</p>
+                  <p>You decide you'd like to purchase a pair of shoes to go with the bag you picked out. You search for a pair of shoes to wear to dinner with your friend available for pickup at the store closest to your house, but can't find anything you like in your size. So, you decide to try your luck at another store nearby.</p>
                 </div>
                 <div class="work-detail__table-wrap">
                 <table class="work-detail__table">
@@ -531,7 +560,7 @@
                     </tr>
                     <tr>
                       <th scope="row">6</th>
-                      <td>Find a pair of shoes  that you want to purchase on the Nordstrom Rack website.</td>
+                      <td>Find a pair of shoes that you want to purchase on the Nordstrom Rack website.</td>
                       <td>Nordstrom Rack homepage</td>
                       <td>The participant successfully finds an available pickup item from a different store</td>
                     </tr>
@@ -550,12 +579,24 @@
                   </tbody>
                 </table>
               </div>
+                <div class="work-detail__prose">
+                  <p>Before checkout: <em>What do you expect to see when you get to the checkout page?</em></p>
+                  <p><strong>Post-task questions</strong></p>
+                  <ul>
+                    <li>Overall, how easy or difficult was it to complete this process?</li>
+                    <li>Was there anything particularly frustrating or confusing?</li>
+                    <li>Was there anything you found particularly easy or enjoyable?</li>
+                    <li>If you could change one thing about the process, what would it be?</li>
+                    <li>Is there anything else you'd like to share about your experience?</li>
+                  </ul>
+                </div>
               </article>
 
-              <article class="work-detail__scenario-block tj-fade" data-on-scroll="0" data-delay=".12">
+              <article class="work-detail__scenario-block tj-fade" data-on-scroll="0" data-delay=".1">
                 <div class="work-detail__scenario-intro work-detail__prose">
                   <h3 class="work-detail__kicker" id="nordstrom-scenario-3-heading">Scenario 3</h3>
-                  <p>You find a product you really want but you are not sure how long the item will be held once you purchase it. Try to find customer support or information on how long you have to pick up the item.</p>
+                  <p>Right now, you’re still on the checkout page. Based on the information shown on this page, what’s your interpretation of when you can pick up the items you’d like to purchase?</p>
+                  <p>Got it! Now, imagine you’re shopping on the Nordstrom Rack website and find a product you’d like to purchase for in-store pickup. However, you’re unsure how long the store will hold the item after you place your order. Your goal is to find this information.</p>
                 </div>
                 <div class="work-detail__table-wrap">
                 <table class="work-detail__table">
@@ -577,48 +618,43 @@
                   </tbody>
                 </table>
               </div>
+                <div class="work-detail__prose">
+                  <p><strong>Post-task questions</strong></p>
+                  <ul>
+                    <li>Overall, how easy or difficult was it to complete this process?</li>
+                    <li>Was there anything particularly frustrating or confusing?</li>
+                    <li>Was there anything you found particularly easy or enjoyable?</li>
+                    <li>If you could change one thing about the process, what would it be?</li>
+                    <li>Is there anything else you'd like to share about your experience?</li>
+                  </ul>
+                </div>
               </article>
 
-              <h3 class="work-detail__kicker tj-fade" data-on-scroll="0" data-delay=".16" id="nordstrom-bopis-appendix-heading">Participant Shopping Habits</h3>
-              <div class="work-detail__prose tj-fade" data-on-scroll="0" data-delay=".16">
-                <p>Participants use “Buy Online, Pick Up in Store” for speed, convenience, and savings.</p>
-                <ul>
-                  <li>6 of 8 participants had purchased items online for in-store pickup</li>
-                  <li>1 of 8 had used Nordstrom’s “Buy Online, Pick Up in Store” service</li>
-                </ul>
-                <p>Top reasons included getting items faster than shipping, the convenience of reserving products without searching in-store, discounts or promotions exclusive to in-store pickup, and added security for expensive purchases.</p>
-              </div>
-
-              <h3 class="work-detail__kicker tj-fade" data-on-scroll="0" data-delay=".18" id="nordstrom-questionnaire-appendix-heading">Post-Test Questionnaire Results</h3>
-              <div class="work-detail__prose tj-fade" data-on-scroll="0" data-delay=".18">
-                <p>Participants rated their experience across five dimensions on a 5-point scale.</p>
-                <ul>
-                  <li><strong>3.6</strong> — Navigation ease — generally acceptable; familiar patterns helped</li>
-                  <li><strong>3.1</strong> — Finding pickup items — lowest rated; filter issues directly impacted this</li>
-                  <li><strong>3.8</strong> — Purchase process — checkout mechanics felt straightforward when working</li>
-                  <li><strong>3.5</strong> — Information clarity — pickup-specific info often ambiguous</li>
-                  <li><strong>3.1</strong> — Overall satisfaction — dragged down by filter and multi-store frustrations</li>
-                </ul>
-              </div>
-
-              <h3 class="work-detail__kicker tj-fade" data-on-scroll="0" data-delay=".2" id="nordstrom-future-appendix-heading">Suggestions for Future Research</h3>
-              <div class="work-detail__prose tj-fade" data-on-scroll="0" data-delay=".2">
-                <ul>
-                  <li><strong>Prototype testing.</strong> Prototype and test design solutions to improve filtering accuracy and address unexpected system behavior at checkout when ordering from multiple stores.</li>
-                  <li><strong>Usability testing for the post-purchase pickup flow.</strong> Build on this study to evaluate order confirmation, updates, and in-store item retrieval.</li>
-                  <li><strong>Store location changes while shopping.</strong> Research how often users change store locations while browsing and their motivations for doing so, to help determine whether checkout needs to accommodate that behavior.</li>
-                  <li><strong>Broader demographics.</strong> Recruit across a wider age range, including less frequent online shoppers, to surface friction that younger, digitally fluent users may navigate around.</li>
-                </ul>
-              </div>
-
-              <h3 class="work-detail__kicker tj-fade" data-on-scroll="0" data-delay=".22" id="nordstrom-report-appendix-heading">Full Report</h3>
-              <div class="work-detail__prose tj-fade" data-on-scroll="0" data-delay=".22">
-                <p>
-                  <a class="work-detail__cta" href="./assets/documents/Nordstrom_Rack_Portfolio.pdf" target="_blank" rel="noopener noreferrer">
-                    <span class="work-detail__cta-label">Nordstrom Rack portfolio PDF</span>
-                    <span class="work-detail__cta-arrow" aria-hidden="true">↗</span>
-                  </a>
-                </p>
+              <div class="work-detail__prose work-detail__interview-guide tj-fade" data-on-scroll="0" data-delay=".12">
+                <article class="interview-guide__block">
+                  <header class="interview-guide__block-header">
+                    <h3 class="work-detail__kicker" id="nordstrom-post-test-heading">Post-Test Questionnaire</h3>
+                  </header>
+                  <div class="interview-guide__block-body">
+                    <p>Thank you for participating in our study! We truly appreciate your time and feedback. Before you go, we invite you to complete our post-test questionnaire to share your overall experience with the in-store pickup option on the Nordstrom Rack website.</p>
+                    <p>Please take a few moments to answer the following questions based on your experience with the Nordstrom Rack website.</p>
+                    <ol class="work-detail__interview-guidelines" aria-label="Post-test Likert questions">
+                      <li>How easy was it to navigate the Nordstrom Rack website while completing your tasks? <em>(1 = Very difficult, 5 = Very easy)</em></li>
+                      <li>How easy was it to find items that were available for in-store pickup? <em>(1 = Very difficult, 5 = Very easy)</em></li>
+                      <li>How straightforward was the process of purchasing a product for in-store pickup? <em>(1 = Very difficult, 5 = Very easy)</em></li>
+                      <li>How clear was the information provided about picking up your item in-store? <em>(1 = Not clear at all, 5 = Very clear)</em></li>
+                      <li>Overall, how satisfied were you with your experience on the Nordstrom Rack website? <em>(1 = Very dissatisfied, 5 = Very satisfied)</em></li>
+                    </ol>
+                    <p>Ask participants after the session:</p>
+                    <ul class="work-detail__interview-guidelines" aria-label="Post-session follow-up questions">
+                      <li>How did you feel about the overall flow of completing your tasks from finding a product to purchasing it for pickup?</li>
+                      <li>Was there any point during the tasks where you felt unsure about what to do next? If so, can you explain?</li>
+                      <li>Did you encounter any technical issues (e.g., error messages, broken links) while completing your tasks? If so, how did it affect your experience?</li>
+                      <li>What changes or improvements would you suggest to make the process of purchasing and picking up items easier?</li>
+                      <li>Is there anything else you would like to share about your experience or about the Nordstrom Rack website in general?</li>
+                    </ul>
+                  </div>
+                </article>
               </div>
             </div>
           </section>
