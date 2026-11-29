@@ -14430,7 +14430,8 @@ body.page-inclusive-design-lab .work-detail__fav-split--idl .work-detail__prose-
   display: grid;
   grid-template-columns: 1fr;
   gap: clamp(14px, 2vh, 20px);
-  max-width: 52rem;
+  max-width: none;
+  width: 100%;
   margin-top: 0;
 }
 
@@ -14446,7 +14447,7 @@ body.page-inclusive-design-lab .work-detail__fav-split--idl .work-detail__prose-
   body.page-inclusive-lab .work-detail__fav-split--idl .work-detail__prose--fav > p:first-child,
   body.page-inclusive-design-lab .work-detail__fav-split--idl .work-detail__prose--fav > p:first-child {
     grid-column: 1 / -1;
-    max-width: 40rem;
+    max-width: none;
   }
 }
 
@@ -15577,15 +15578,15 @@ body.page-course-registration .work-detail,
 body.page-fashionxai-research .work-detail,
 body.page-assisted-driving-vision .work-detail {
   box-sizing: border-box;
-  width: min(96vw, 82rem);
-  max-width: min(96vw, 82rem);
-  margin-top: clamp(28px, 5vh, 56px);
+  width: min(calc(100vw - 28px), 96rem);
+  max-width: min(calc(100vw - 28px), 96rem);
+  margin-top: clamp(40px, 7vh, 72px);
   margin-left: auto;
   margin-right: auto;
   padding:
-    clamp(1.75rem, 3.8vw, 2.75rem)
-    clamp(1.5rem, 3.8vw, 3.25rem)
-    clamp(2.5rem, 6vh, 4rem);
+    clamp(1.85rem, 4vw, 3rem)
+    clamp(1.35rem, 3.2vw, 2.75rem)
+    clamp(2.75rem, 6.5vh, 4.25rem);
   border-radius: clamp(20px, 2.4vw, 32px);
   border: 1px solid rgba(232, 236, 220, 0.2);
   background: rgba(12, 16, 11, 0.4);
@@ -15644,7 +15645,7 @@ body.page-board-games-onboarding.site-editorial .inner_top_gap,
 body.page-course-registration.site-editorial .inner_top_gap,
 body.page-fashionxai-research.site-editorial .inner_top_gap,
 body.page-assisted-driving-vision.site-editorial .inner_top_gap {
-  padding-top: clamp(96px, 14vh, 132px);
+  padding-top: clamp(120px, 18vh, 168px);
 }
 
 @media only screen and (min-width: 992px) {
@@ -15658,7 +15659,7 @@ body.page-assisted-driving-vision.site-editorial .inner_top_gap {
   body.page-course-registration.site-editorial .inner_top_gap,
   body.page-fashionxai-research.site-editorial .inner_top_gap,
   body.page-assisted-driving-vision.site-editorial .inner_top_gap {
-    padding-top: clamp(108px, 13vh, 148px);
+    padding-top: clamp(132px, 17vh, 188px);
   }
 }
 
@@ -15673,10 +15674,10 @@ body.page-assisted-driving-vision.site-editorial .inner_top_gap {
   body.page-course-registration .work-detail,
   body.page-fashionxai-research .work-detail,
   body.page-assisted-driving-vision .work-detail {
-    width: min(100vw - 16px, 82rem);
-    max-width: min(100vw - 16px, 82rem);
-    margin-top: clamp(16px, 3vh, 28px);
-    padding: clamp(1.2rem, 4.5vw, 1.55rem) clamp(1.05rem, 4vw, 1.35rem) clamp(1.85rem, 5vh, 2.6rem);
+    width: min(100vw - 12px, 96rem);
+    max-width: min(100vw - 12px, 96rem);
+    margin-top: clamp(20px, 4vh, 36px);
+    padding: clamp(1.2rem, 4.5vw, 1.55rem) clamp(0.95rem, 3.5vw, 1.25rem) clamp(1.85rem, 5vh, 2.6rem);
     border-radius: 20px;
   }
 
@@ -15690,7 +15691,7 @@ body.page-assisted-driving-vision.site-editorial .inner_top_gap {
   body.page-course-registration.site-editorial .inner_top_gap,
   body.page-fashionxai-research.site-editorial .inner_top_gap,
   body.page-assisted-driving-vision.site-editorial .inner_top_gap {
-    padding-top: clamp(88px, 12vh, 112px);
+    padding-top: clamp(100px, 14vh, 128px);
   }
 }
 
