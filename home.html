@@ -1,2 +1,369 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><title>Amy Lee</title><link rel="canonical" href="https://seunghyun-lee.com/"><meta http-equiv="refresh" content="0; url=/"><script>location.replace("/")</script></head><body><p><a href="/">Go to my portfolio</a></p></body></html>
+<!doctype html>
+<html class="no-js" lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache">
+  <meta name="description" content="Amy is a UX Researcher who makes websites and apps easier to use for diverse communities."
+
+  <title></title>
+
+  <link rel="icon" href="./favicon.ico?v=20260609j" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32.png?v=20260609j">
+  <link rel="icon" type="image/png" sizes="120x120" href="./assets/images/favicon.png?v=20260609j">
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/images/apple-touch-icon.png?v=20260609j">
+
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/agina-icons.css">
+  <link rel="stylesheet" href="assets/css/meanmenu.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/site-editorial.css?v=20261128st2">
+  <link rel="preload" as="image" href="./assets/images/projects/nordstrom-rack-pickup-filter.png?v=20261117cards6">
+  <link rel="preload" as="image" href="./assets/images/projects/inclusive-design-ai-probe.png?v=20261117cards8">
+
+  <script>
+    (function () {
+      var scrollToWork = false;
+      try {
+        scrollToWork = sessionStorage.getItem("homeScrollToWork") === "1";
+      } catch (e) {}
+      var hash = window.location.hash;
+      var landingHashes = { about: 1, contact: 1 };
+      if (hash === "#work" && !scrollToWork) {
+        history.replaceState(null, "", location.pathname + location.search);
+      }
+      if (hash === "#work" && scrollToWork) return;
+      if (hash && landingHashes[hash.slice(1)]) return;
+      if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+      window.scrollTo(0, 0);
+    })();
+  </script>
+
+</head>
+
+<body class="site-editorial page-home page-projects page-about">
+  <!-- Preloader -->
+  <div class="tj-preloader">
+
+    <svg viewBox="0 0 1000 1000" preserveAspectRatio="none">
+      <path id="preloaderSvg" d="M0,1005S175,995,500,995s500,5,500,5V0H0Z"></path>
+    </svg>
+
+    <div class="loading_marquee">
+      <span class="marquee_text"></span>
+    </div>
+
+    <div class="tj-preloader_bottom">
+      <div class="loading_text">
+        <span>Loading Please wait...</span>
+      </div>
+      <div class="copyright_text">
+        <span>©2026</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Offcanvas -->
+  <div class="tj-offcanvas-overlay"></div>
+  <div class="tj-offcanvas tj-offcanvas-2">
+    <div class="offcanvas_bg"></div>
+    <div class="offcanvas_wrapper">
+
+      <div class="offcanvas_top d-flex flex-wrap align-items-center justify-content-between gap-3">
+        <button data-filter="*" class="offcanvas_close">
+          <span class="close-text">Close</span>
+
+          <span class="tj_sidebar_toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+
+      <div class="offcanvas_action d-none d-lg-block">
+        <h5 class="greetings">Thank You for Visiting!<img src="./assets/images/icons/start.svg" alt=""></h5>
+      </div>
+
+      <div class="offcanvas_menu mobile_menu d-lg-none"></div>
+
+      <div class="offcanvas_contact tj_contact contact">
+        <div class="sec_subtitle contact_title"><span>Contact</span></div>
+        <a href="tel:+19257855578" class="contact_info">+1 925 785 5578</a>
+        <a href="mailto:amylee041182@gmail.com" class="contact_info">amylee041182@gmail.com</a>
+      </div>
+
+      <ul class="offcanvas_socials tj_socials">
+        <li>
+          <a href="https://www.linkedin.com/in/seunghyun-amy-lee/" target="_blank" rel="noopener noreferrer"><i class="tji-linkedin"></i></a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/amysleedance/" target="_blank" rel="noopener noreferrer"><i class="tji-instagram"></i></a>
+        </li>
+        <li>
+          <a href="./assets/documents/Amy_Lee_Resume.pdf?v=20260627resume" target="_blank" rel="noopener noreferrer" aria-label="Resume PDF">
+            <svg class="tj_socials__resume-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="8" y1="13" x2="16" y2="13"></line>
+              <line x1="8" y1="17" x2="16" y2="17"></line>
+              <line x1="8" y1="9" x2="10" y2="9"></line>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="tj_navigation_wrap_overlay"></div>
+  <header class="tj-header header-1 header-inner header-absolute">
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col">
+          <div class="tj-header_wrap">
+            <div class="site_navigation site_navigation--always">
+              <nav id="mobile-menu">
+                <ul>
+                  <li>
+                    <a href="home.html" data-nav-section="home">Home</a>
+                  </li>
+                  <li>
+                    <a href="home.html#about" data-nav-section="about">About</a>
+                  </li>
+                  <li>
+                    <a href="home.html#work" data-nav-section="projects">Projects</a>
+                  </li>
+                  <li>
+                    <a href="home.html#contact" data-nav-section="contact">Contact</a>
+                  </li>
+                  <li>
+                    <a
+                      href="https://www.linkedin.com/in/seunghyun-amy-lee/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="Amy Lee on LinkedIn (opens in new tab)">LinkedIn</a>
+                  </li>
+                  <li>
+                    <a
+                      href="./assets/documents/Amy_Lee_Resume.pdf?v=20260627resume"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="View CV (opens PDF)">CV</a>
+                  </li>
+                </ul>
+              </nav>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="has-smooth" id="has_smooth"></div>
+  <div id="smooth-wrapper">
+    <div id="smooth-content">
+      <main>
+        <div class="home-hero-band">
+          <div class="inner_top_gap" aria-hidden="true"></div>
+          <div class="home-hero-band__ambient" aria-hidden="true">
+            <span class="home-landing__glow home-landing__glow--left"></span>
+            <span class="home-landing__glow home-landing__glow--right"></span>
+            <span class="home-landing__glow home-landing__glow--accent"></span>
+          </div>
+
+
+        <section class="home-landing-section home-landing-section--editorial home-landing-section--solo" aria-label="Introduction">
+          <div class="container-fluid home-landing__container">
+            <div class="home-landing__inner home-landing__inner--split">
+              <h1 class="visually-hidden">Amy Lee</h1>
+
+              <div class="home-landing__split">
+                <div class="home-landing__split-col home-landing__split-col--headline">
+                  <header class="home-landing__split-head home-landing__split-head--spread">
+                    <div class="home-landing__hero-intro" data-nav-spy-home>
+                      <p class="home-landing__hero-statement home-landing__hero-statement--editorial tj-fade" data-on-scroll="0" data-delay=".02">
+                        <span class="home-landing__statement-kicker">Amy is a <span class="home-landing__statement-highlight">UX Researcher</span> who makes websites and apps easier to use for diverse communities.</span>
+                      </p>
+                    </div>
+
+                    <section id="about" class="home-about tj-fade" data-on-scroll="0" data-delay=".03" aria-labelledby="home-about-heading">
+                      <h2 id="home-about-heading" class="site-section-label">About</h2>
+                      <div class="home-about__body">
+                        <figure class="home-about__portrait">
+                          <img
+                            src="./assets/images/about/amy-contact-graduation.png?v=20261117aboutcontact"
+                            alt="Amy Lee in graduation attire"
+                            width="682"
+                            height="1024"
+                            loading="lazy"
+                            decoding="async">
+                        </figure>
+                        <div class="home-about__copy">
+                          <p class="home-about__text">
+                            I am a UX researcher with a background in computational cognitive science, which is the study of the brain, psychology, and computer science, and I also double majored in interaction design. I started out focused on web and app design and then decided to pursue UX research after working on a study about how blind and low vision people want to discover and experience public art, during my Master’s program in Human Centered Design and Engineering at the University of Washington. I still love design and do design work, but I fell for how open research is, and how talking to people can solve real problems.
+                          </p>
+                          <p class="home-about__text">
+                            After grad school, I took a contract role at Material, which is a research and design consulting company that helps major brands and innovative companies grow, where I supported research on a B2B marketing tool, making sure businesses have a smooth and efficient experience using a marketing platform.
+                          </p>
+                          <p class="home-about__text">
+                            As I continue in my UX research career, I see myself growing in the exploratory research space that cares about learning from people’s real experiences to shape the product direction.
+                          </p>
+                        </div>
+                      </div>
+                    </section>
+
+                    <div class="home-landing__hero-landing tj-fade" data-on-scroll="0" data-delay=".04">
+                      <div id="work" class="home-hero-projects" data-home-hero-bento>
+                        <h2 id="home-projects-heading" class="site-section-label">Projects</h2>
+                        <div class="home-hero-projects__grid home-hero-projects__grid--editorial home-hero-projects__grid--horizontal" role="list" aria-label="Selected work highlights">
+                          <div class="home-hero-projects__card home-hero-projects__card--split" id="hero-project-nordstrom-rack" role="listitem" tabindex="0" data-work-href="nordstrom-rack-pickup.html" aria-label="Nordstrom Rack “Buy Online & Pick Up in Store” Research">
+                            <span class="home-hero-projects__thumb home-hero-projects__thumb--ui home-hero-projects__thumb--ratio-16x9">
+                              <img
+                                src="./assets/images/projects/nordstrom-rack-pickup-filter.png?v=20261117cards6"
+                                alt=""
+                                width="536"
+                                height="446"
+                                loading="eager"
+                                decoding="async"
+                                aria-hidden="true">
+                            </span>
+                            <div class="home-hero-projects__card-body">
+                              <div class="home-hero-projects__card-copy">
+                                <h2 class="home-hero-projects__card-title">Nordstrom Rack “Buy Online &amp; Pick Up in Store” Research</h2>
+                                <p class="home-hero-projects__card-meta">Evaluative research</p>
+                                <p class="home-hero-projects__card-desc">A Principal UX researcher at Nordstrom spotted the same- or next-day pickup filter failing—and it had never been tested with real shoppers. I helped define the parameters, recruit participants, facilitate sessions, and report findings to the UX team. Across 8 remote usability tests with shoppers near Nordstrom Rack stores, one question drove the work: how easily can users navigate the desktop site to find and purchase same- or next-day pickup items?</p>
+                              </div>
+                              <span class="home-hero-projects__card-cta" aria-hidden="true">Read the study <span class="home-hero-projects__card-cta-arrow">→</span></span>
+                            </div>
+                          </div>
+
+                          <div class="home-hero-projects__card home-hero-projects__card--split" id="hero-project-inclusive-design-lab" role="listitem" tabindex="0" data-work-href="inclusive-design-lab.html" aria-label="Unseen City Canvases: Exploring Blind and Low Vision People’s Perspectives on Urban and Public Art Accessibility">
+                            <span class="home-hero-projects__thumb home-hero-projects__thumb--ui home-hero-projects__thumb--ratio-16x9">
+                              <img
+                                src="./assets/images/projects/inclusive-design-ai-probe.png?v=20261117cards8"
+                                alt=""
+                                width="704"
+                                height="448"
+                                loading="lazy"
+                                decoding="async"
+                                aria-hidden="true">
+                            </span>
+                            <div class="home-hero-projects__card-body">
+                              <div class="home-hero-projects__card-copy">
+                                <h2 class="home-hero-projects__card-title">Unseen City Canvases: Exploring Blind and Low Vision People’s Perspectives on Urban and Public Art Accessibility</h2>
+                                <p class="home-hero-projects__card-meta">Exploratory Research</p>
+                                <p class="home-hero-projects__card-desc">Art accessibility had focused on museums and galleries, while urban accessibility mostly treated the city as a navigation problem. I helped run 16 remote interviews with BLV participants across the U.S., then an on-site focus group in Seattle, to learn how people want to discover and engage with urban art—including AI descriptions, spatial audio, tactile graphics, and alerts. One question drove the work: how do BLV people wish to discover and engage with urban and public art?</p>
+                              </div>
+                              <span class="home-hero-projects__card-cta" aria-hidden="true">Read the study <span class="home-hero-projects__card-cta-arrow">→</span></span>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <section id="contact" class="home-contact tj-fade" data-on-scroll="0" data-delay=".04" aria-labelledby="home-contact-heading">
+                      <div class="home-contact__layout">
+                        <div class="home-contact__intro">
+                          <h2 id="home-contact-heading" class="site-section-label">Contact</h2>
+                          <p class="home-contact__lead">Open to UX research opportunities.</p>
+                          <ul class="home-contact__channels">
+                            <li>
+                              <a class="home-contact__link" href="mailto:amylee041182@gmail.com">amylee041182@gmail.com</a>
+                            </li>
+                            <li>
+                              <a class="home-contact__link" href="tel:+19257855578">+1 925 785 5578</a>
+                            </li>
+                            <li>
+                              <a
+                                class="home-contact__link home-contact__link--external"
+                                href="https://www.linkedin.com/in/seunghyun-amy-lee/"
+                                target="_blank"
+                                rel="noopener noreferrer">LinkedIn</a>
+                            </li>
+                          </ul>
+                        </div>
+
+                        <div class="home-contact__form-panel tj-contact-section-3">
+                          <div class="contact-form style-3 contact-form--compact">
+                            <div id="contact-form-sent" class="alert alert-success contact-form__alert" role="status" style="display: none;">
+                              Thanks — your message was sent. I will get back to you soon.
+                            </div>
+                            <div id="contact-form-error" class="alert alert-warning contact-form__alert" role="alert" style="display: none;"></div>
+                            <form id="contact-form-3" class="contact-form__fields" action="#" method="post">
+                              <input type="hidden" name="_to" value="amylee041182@gmail.com">
+                              <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-5000px;width:0;height:0;opacity:0;pointer-events:none;border:0;padding:0;margin:0;">
+                              <div class="form-input contact-form__field">
+                                <label class="cf-label">Name<span>*</span></label>
+                                <input type="text" name="name" required autocomplete="name" placeholder="Your name">
+                              </div>
+                              <div class="form-input contact-form__field">
+                                <label class="cf-label">Email<span>*</span></label>
+                                <input type="email" name="email" required autocomplete="email" placeholder="you@email.com">
+                              </div>
+                              <div class="form-input contact-form__field contact-form__field--full">
+                                <label class="cf-label">Phone <span class="cf-label-optional">(optional)</span></label>
+                                <input type="tel" name="phone" autocomplete="tel" placeholder="Phone number">
+                              </div>
+                              <div class="form-input contact-form__field contact-form__field--full contact-form__field--message">
+                                <label class="cf-label">Message<span>*</span></label>
+                                <textarea name="message" required rows="4" placeholder="Tell me a little about the role or what you’d like to chat about"></textarea>
+                              </div>
+                              <div class="submit-area">
+                                <div class="submit-btn">
+                                  <button type="submit" class="home-contact__submit">
+                                    <span class="home-contact__submit-label">Send Message</span>
+                                    <span class="home-contact__submit-arrow" aria-hidden="true">→</span>
+                                  </button>
+                                </div>
+                              </div>
+                            </form>
+                          </div>
+                        </div>
+                      </div>
+                    </section>
+
+                    <p class="site-colophon tj-fade" data-on-scroll="0" data-delay=".04">
+                      <a class="site-colophon__link" href="web-design.html">Web Design</a>
+                    </p>
+                  </header>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        </div>
+
+      </main>
+    </div>
+  </div>
+
+  <script src="assets/js/jquery.min.js"></script>
+  <script src="assets/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/gsap.min.js"></script>
+  <script src="assets/js/gsap-scroll-trigger.min.js"></script>
+  <script src="assets/js/gsap-scroll-smoother.js"></script>
+  <script src="assets/js/gsap-scroll-to-plugin.min.js"></script>
+  <script src="assets/js/gsap-split-text.min.js"></script>
+  <script src="assets/js/gsap-custom-easc.min.js"></script>
+  <script src="assets/js/meanmenu.js"></script>
+  <script src="assets/js/magiccursor.js"></script>
+  <script src="assets/js/imagesloaded-pkgd.js"></script>
+  <script src="assets/js/isotope.pkgd.min.js"></script>
+  <script src="assets/js/window-shape-animation.js"></script>
+  <script src="assets/js/preloader.js"></script>
+  <script src="assets/js/gsap-custom-animations.js"></script>
+  <script src="assets/js/main.js?v=20261117nojump"></script>
+  <script src="assets/js/chat-avatar-fix.js?v=20260622about"></script>
+  <script src="assets/js/contact-form.js?v=20261117form"></script>
+</body>
+
+</html>
